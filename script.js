@@ -11,24 +11,24 @@
     battle: "Бой и аналитика",
     ui: "Интерфейс и удобство",
     libs: "Библиотеки",
+    other: "Прочие",
   };
 
-  const MODS = [
-    { name: "Выход по F4", version: "v1.0.0", category: "custom", description: "Мгновенный выход в ангар по F4 после уничтожения, двойное нажатие пока жив.", dependency: null },
-    { name: "Защита взвода", version: "v1.0.0", category: "custom", description: "Показывает кнопку «Готов» у командира, пока все совзводные не будут готовы.", dependency: null },
-    { name: "Фильтры стилей", version: "v1.0.0", category: "custom", description: "Поиск по названию, избранное, продажа, только текущий танк и снятие стиля с другого танка.", dependency: null },
-    { name: "Фильтры техники", version: "v1.0.0", category: "custom", description: "6 доп. кнопок в фильтрах ангара: фарм, льготы, полевая, прокачка, экипаж, 3D-стиль.", dependency: "OpenWG Gameface" },
-    { name: "Battle Hits", version: "v2.4.3", category: "battle", description: "Просмотр всех полученных и нанесённых попаданий в ангаре.", dependency: null },
-    { name: "HP в ушах команд", version: "v1.4.0", category: "battle", description: "Показывает очки прочности союзников и врагов в панелях команд.", dependency: "OldSkool ModsCore" },
-    { name: "PMOD", version: "v1.81.18", category: "battle", description: "Комплекс боевых улучшений: зум, камера, статистика сессии и прочее.", dependency: null },
-    { name: "Отметки на орудии", version: "v1.4.02", category: "battle", description: "Счётчик процента отметок прямо в бою.", dependency: null },
-    { name: "Автосбор клановых наград", version: "v1.0.1", category: "ui", description: "Автоматически забирает готовые награды кланового снабжения в ангаре.", dependency: null },
-    { name: "Автосбор подарков питомца", version: "v2.0.5", category: "ui", description: "Автоматически взаимодействует с питомцем и забирает лут в ангаре.", dependency: null },
-    { name: "Меню настроек модов", version: "v2.1.19", category: "ui", description: "Единое окно настроек модов в ангаре (Gameface).", dependency: null },
-    { name: "Мост настроек модов", version: "v1.0.3", category: "ui", description: "Перенаправляет старые моды modsSettingsApi в новое меню настроек.", dependency: null },
-    { name: "OldSkool ModsCore", version: "v1.4.1", category: "libs", description: "Служебная библиотека настроек для модов OldSkool.", dependency: null },
-    { name: "OpenWG Common", version: "v2.9.0.0000", category: "libs", description: "Базовая библиотека OpenWG (включая настройки GPU и FPS неактивного окна).", dependency: null },
-    { name: "OpenWG Gameface", version: "v1.2.2", category: "libs", description: "Загрузчик Gameface-модов и инъекций в новый интерфейс ангара.", dependency: null },
+  const RU_TO_CAT = {
+    "Свои": "custom",
+    "Бой и аналитика": "battle",
+    "Интерфейс и удобство": "ui",
+    "Библиотеки": "libs",
+    "Прочие": "libs",
+  };
+
+  const MANIFEST_URL = "./manifest.json";
+
+  let MODS = [
+    { id: "me.onter.quick_exit", name: "Выход по F4", version: "v1.0.0", category: "custom", description: "Мгновенный выход в ангар по F4 после уничтожения, двойное нажатие пока жив.", dependencies: [] },
+    { id: "me.onter.platoon_ready", name: "Защита взвода", version: "v1.0.0", category: "custom", description: "Показывает кнопку «Готов» у командира, пока все совзводные не будут готовы.", dependencies: [] },
+    { id: "me.onter.extra_style_filters", name: "Фильтры стилей", version: "v1.0.0", category: "custom", description: "Поиск по названию, избранное, продажа, только текущий танк и снятие стиля с другого танка.", dependencies: [] },
+    { id: "me.onter.extra_tank_filters", name: "Фильтры техники", version: "v1.0.0", category: "custom", description: "6 доп. кнопок в фильтрах ангара: фарм, льготы, полевая, прокачка, экипаж, 3D-стиль.", dependencies: ["net.openwg.gameface"] },
   ];
 
   const navToggle = document.querySelector(".nav-toggle");
@@ -98,6 +98,47 @@
     });
   }
 
+  function getModTitleById(id) {
+    const found = MODS.find((m) => m.id === id);
+    return found ? found.name : id;
+  }
+
+  function renderDepsMap() {
+    const panel = document.getElementById("deps-panel");
+    const grid = document.getElementById("deps-map");
+    if (!panel || !grid) return;
+
+    const edges = [];
+    MODS.forEach((mod) => {
+      (mod.dependencies || []).forEach((depId) => {
+        edges.push({ from: mod.name, to: getModTitleById(depId) });
+      });
+    });
+
+    if (edges.length === 0) {
+      panel.hidden = true;
+      return;
+    }
+
+    grid.replaceChildren(
+      ...edges.map((e) => {
+        const chip = document.createElement("div");
+        chip.className = "deps-edge";
+        const from = document.createElement("span");
+        from.textContent = e.from;
+        const arrow = document.createElement("span");
+        arrow.className = "deps-arrow";
+        arrow.textContent = "→";
+        const to = document.createElement("span");
+        to.className = "deps-target mono";
+        to.textContent = e.to;
+        chip.append(from, arrow, to);
+        return chip;
+      })
+    );
+    panel.hidden = false;
+  }
+
   function createModCard(mod) {
     const card = document.createElement("article");
     card.className = "mod-card";
@@ -120,15 +161,15 @@
     meta.className = "mod-meta";
     const catTag = document.createElement("span");
     catTag.className = "mod-tag";
-    catTag.textContent = CATEGORY_LABELS[mod.category] || mod.category;
+    catTag.textContent = mod.rawCategory || CATEGORY_LABELS[mod.category] || mod.category;
     meta.append(catTag);
 
-    if (mod.dependency) {
+    (mod.dependencies || []).forEach((depId) => {
       const depTag = document.createElement("span");
       depTag.className = "mod-tag mod-tag-dep mono";
-      depTag.textContent = `Зависимость: ${mod.dependency}`;
+      depTag.textContent = `Требует: ${getModTitleById(depId)}`;
       meta.append(depTag);
-    }
+    });
 
     card.append(head, desc, meta);
     return card;
@@ -141,7 +182,8 @@
       const matchesCat = activeCategory === "all" || mod.category === activeCategory;
       if (!matchesCat) return false;
       if (!q) return true;
-      const haystack = [mod.name, mod.description, mod.version, mod.dependency || "", CATEGORY_LABELS[mod.category] || ""]
+      const depNames = (mod.dependencies || []).map(getModTitleById).join(" ");
+      const haystack = [mod.name, mod.description, mod.version, depNames, mod.rawCategory || CATEGORY_LABELS[mod.category] || ""]
         .join(" ")
         .toLowerCase();
       return haystack.includes(q);
@@ -150,6 +192,29 @@
     modsListEl.replaceChildren(...filtered.map(createModCard));
     if (modsCountLabel) modsCountLabel.textContent = `Показано: ${filtered.length} из ${MODS.length}`;
     if (modsEmptyEl) modsEmptyEl.hidden = filtered.length > 0;
+  }
+
+  async function hydrateManifest() {
+    try {
+      const response = await fetch(MANIFEST_URL, { cache: "no-store" });
+      if (!response.ok) return;
+      const manifest = await response.json();
+      if (!manifest || !Array.isArray(manifest.mods)) return;
+      MODS = manifest.mods.map((m) => ({
+        id: m.id,
+        name: m.name,
+        version: `v${String(m.version || "").replace(/^v/, "")}`,
+        category: RU_TO_CAT[m.category] || "libs",
+        rawCategory: m.category,
+        description: m.description || "",
+        dependencies: Array.isArray(m.dependencies) ? m.dependencies : [],
+      }));
+      updateCategoryCounts();
+      renderDepsMap();
+      renderMods();
+    } catch {
+      // Fallback to embedded list
+    }
   }
 
   tabButtons.forEach((btn) => {
@@ -186,7 +251,9 @@
   }
 
   updateCategoryCounts();
+  renderDepsMap();
   renderMods();
+  hydrateManifest();
 
   function pickInstallerAsset(assets) {
     if (!Array.isArray(assets)) return null;

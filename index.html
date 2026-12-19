@@ -402,7 +402,12 @@
           </label>
         </div>
 
-        <div class="mods-meta mono" aria-live="polite" id="mods-count-label">Показано: 15 из 15</div>
+        <div class="deps-panel" id="deps-panel" hidden>
+          <div class="deps-panel-title">Карта зависимостей (из единого <code class="inline-code">manifest.json</code>)</div>
+          <div class="deps-grid" id="deps-map"></div>
+        </div>
+
+        <div class="mods-meta mono" aria-live="polite" id="mods-count-label">Загрузка manifest.json...</div>
         <div class="mods-list" id="mods-list"></div>
         <div class="mods-empty" id="mods-empty" hidden>
           <p>По этому запросу ничего не найдено.</p>
