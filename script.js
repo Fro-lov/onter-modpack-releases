@@ -124,6 +124,8 @@
       ...edges.map((e) => {
         const chip = document.createElement("div");
         chip.className = "deps-edge";
+        chip.dataset.fromId = MODS.find((m) => m.name === e.from)?.id || "";
+        chip.dataset.toId = MODS.find((m) => m.name === e.to)?.id || "";
         const from = document.createElement("span");
         from.textContent = e.from;
         const arrow = document.createElement("span");
@@ -133,15 +135,54 @@
         to.className = "deps-target mono";
         to.textContent = e.to;
         chip.append(from, arrow, to);
+        chip.addEventListener("mouseenter", () => highlightRelations(chip.dataset.fromId));
+        chip.addEventListener("mouseleave", clearRelations);
         return chip;
       })
     );
     panel.hidden = false;
   }
 
+  function highlightRelations(modId) {
+    if (!modId) return;
+    const mod = MODS.find((m) => m.id === modId);
+    if (!mod) return;
+    const deps = new Set(mod.dependencies || []);
+    const dependents = new Set(
+      MODS.filter((m) => (m.dependencies || []).includes(modId)).map((m) => m.id)
+    );
+    if (deps.size === 0 && dependents.size === 0) return;
+
+    document.querySelectorAll(".mod-card").forEach((card) => {
+      const cid = card.dataset.modId;
+      card.classList.remove("is-rel-dim", "is-rel-dep", "is-rel-dependent");
+      if (cid === modId) return;
+      if (deps.has(cid)) card.classList.add("is-rel-dep");
+      else if (dependents.has(cid)) card.classList.add("is-rel-dependent");
+      else card.classList.add("is-rel-dim");
+    });
+
+    document.querySelectorAll(".deps-edge").forEach((edge) => {
+      const f = edge.dataset.fromId;
+      const t = edge.dataset.toId;
+      edge.classList.remove("is-rel-dim", "is-rel-dep");
+      if (f === modId || t === modId) edge.classList.add("is-rel-dep");
+      else edge.classList.add("is-rel-dim");
+    });
+  }
+
+  function clearRelations() {
+    document.querySelectorAll(".mod-card, .deps-edge").forEach((el) => {
+      el.classList.remove("is-rel-dim", "is-rel-dep", "is-rel-dependent");
+    });
+  }
+
   function createModCard(mod) {
     const card = document.createElement("article");
     card.className = "mod-card";
+    card.dataset.modId = mod.id || "";
+    card.addEventListener("mouseenter", () => highlightRelations(mod.id));
+    card.addEventListener("mouseleave", clearRelations);
 
     const head = document.createElement("div");
     head.className = "mod-card-head";

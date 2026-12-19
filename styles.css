@@ -377,3 +377,29 @@ ul, ol { padding: 0; list-style: none; }
 .deps-target {
   color: #a8a49c;
 }
+
+/* Interactive dependency highlighting */
+.mod-card {
+  transition: opacity 160ms ease, border-color 160ms ease, background-color 160ms ease;
+}
+
+.mod-card.is-rel-dim,
+.deps-edge.is-rel-dim {
+  opacity: 0.34;
+}
+
+.mod-card.is-rel-dep,
+.deps-edge.is-rel-dep {
+  border-color: #d89b3c;
+  background: rgba(216, 155, 60, 0.1);
+}
+
+.mod-card.is-rel-dependent {
+  border-color: #62b879;
+  background: rgba(98, 184, 121, 0.1);
+}
+
+.deps-edge {
+  cursor: pointer;
+  transition: opacity 160ms ease, border-color 160ms ease, background-color 160ms ease;
+}
