@@ -45,7 +45,8 @@
       "hint": "Открытый мод. Работает прямо в окне фильтров кастомизации",
       "dependencies": [],
       "downloadUrl": "",
-      "defaultEnabled": true
+      "defaultEnabled": true,
+      "preview": "assets/mods/me.onter.extra_style_filters.jpg"
     },
     {
       "id": "me.onter.extra_tank_filters",
@@ -61,7 +62,8 @@
         "net.openwg.gameface"
       ],
       "downloadUrl": "",
-      "defaultEnabled": true
+      "defaultEnabled": true,
+      "preview": "assets/mods/me.onter.extra_tank_filters.jpg"
     },
     {
       "id": "me.poliroid.battlehits",
@@ -75,7 +77,8 @@
       "hint": "Полезно для разбора пробитий и ошибок после боя",
       "dependencies": [],
       "downloadUrl": "",
-      "defaultEnabled": true
+      "defaultEnabled": true,
+      "preview": "assets/mods/me.poliroid.battlehits.jpg"
     },
     {
       "id": "oldskool.players_panel_hp",
@@ -163,7 +166,8 @@
         "net.openwg.gameface"
       ],
       "downloadUrl": "",
-      "defaultEnabled": true
+      "defaultEnabled": true,
+      "preview": "assets/mods/aslain.modmenu.jpg"
     },
     {
       "id": "aslain.modssettingsbridge",

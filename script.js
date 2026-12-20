@@ -212,6 +212,26 @@
       meta.append(depTag);
     });
 
+    if (mod.preview) {
+      const pbtn = document.createElement("button");
+      pbtn.type = "button";
+      pbtn.className = "mod-preview-btn";
+      pbtn.textContent = "Скрин";
+      pbtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const lb = document.getElementById("site-lightbox");
+        const titleEl = document.getElementById("site-lightbox-title");
+        const imgEl = document.getElementById("site-lightbox-img");
+        if (lb && titleEl && imgEl) {
+          titleEl.textContent = mod.name;
+          imgEl.src = mod.preview.startsWith("http") ? mod.preview : `./${mod.preview}`;
+          imgEl.alt = mod.name;
+          lb.hidden = false;
+        }
+      });
+      meta.append(pbtn);
+    }
+
     card.append(head, desc, meta);
     return card;
   }
@@ -249,6 +269,7 @@
         rawCategory: m.category,
         description: m.description || "",
         dependencies: Array.isArray(m.dependencies) ? m.dependencies : [],
+        preview: m.preview || null,
       }));
       updateCategoryCounts();
       renderDepsMap();
@@ -375,6 +396,19 @@
     } catch {
       // Тихий фолбэк.
     }
+  }
+
+  const lbEl = document.getElementById("site-lightbox");
+  const lbClose = document.getElementById("site-lightbox-close");
+  if (lbEl && lbClose) {
+    const closeLb = () => {
+      lbEl.hidden = true;
+      const imgEl = document.getElementById("site-lightbox-img");
+      if (imgEl) imgEl.src = "";
+    };
+    lbClose.addEventListener("click", closeLb);
+    lbEl.addEventListener("click", (e) => { if (e.target === lbEl) closeLb(); });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !lbEl.hidden) closeLb(); });
   }
 
   hydrateLatestRelease();
