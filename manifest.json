@@ -108,7 +108,8 @@
       "hint": "Настройки лежат в mods/configs/pmod",
       "dependencies": [],
       "downloadUrl": "",
-      "defaultEnabled": true
+      "defaultEnabled": true,
+      "preview": "assets/mods/me.poliroid.pmod.jpg"
     },
     {
       "id": "tv.lebwa.gunmarks",
@@ -136,7 +137,8 @@
       "hint": "Удобно, чтобы награды не сгорали",
       "dependencies": [],
       "downloadUrl": "",
-      "defaultEnabled": true
+      "defaultEnabled": true,
+      "preview": "assets/mods/Aslain.ClanRewardsAutoClaim.jpg"
     },
     {
       "id": "pet.auto.claim",
@@ -150,7 +152,8 @@
       "hint": "Экономит клики в ангаре",
       "dependencies": [],
       "downloadUrl": "",
-      "defaultEnabled": true
+      "defaultEnabled": true,
+      "preview": "assets/mods/pet.auto.claim.jpg"
     },
     {
       "id": "aslain.modmenu",
