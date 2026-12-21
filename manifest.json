@@ -94,7 +94,8 @@
         "oldskool.modscore"
       ],
       "downloadUrl": "",
-      "defaultEnabled": true
+      "defaultEnabled": true,
+      "preview": "assets/mods/oldskool.players_panel_hp.jpg"
     },
     {
       "id": "me.poliroid.pmod",
@@ -123,7 +124,8 @@
       "hint": "Помогает отслеживать прогресс отметок в реальном времени",
       "dependencies": [],
       "downloadUrl": "",
-      "defaultEnabled": true
+      "defaultEnabled": true,
+      "preview": "assets/mods/tv.lebwa.gunmarks.jpg"
     },
     {
       "id": "Aslain.ClanRewardsAutoClaim",
