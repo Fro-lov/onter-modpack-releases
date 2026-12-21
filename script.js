@@ -179,10 +179,42 @@
 
   function createModCard(mod) {
     const card = document.createElement("article");
-    card.className = "mod-card";
+    card.className = "mod-card" + (mod.preview ? " has-preview" : "");
     card.dataset.modId = mod.id || "";
     card.addEventListener("mouseenter", () => highlightRelations(mod.id));
     card.addEventListener("mouseleave", clearRelations);
+
+    if (mod.preview) {
+      const thumbWrap = document.createElement("button");
+      thumbWrap.type = "button";
+      thumbWrap.className = "mod-thumb";
+      thumbWrap.setAttribute("aria-label", `Открыть скриншот: ${mod.name}`);
+      const img = document.createElement("img");
+      const url = mod.preview.startsWith("http") ? mod.preview : `./${mod.preview}`;
+      img.src = url;
+      img.alt = mod.name;
+      img.loading = "lazy";
+      const zoomHint = document.createElement("span");
+      zoomHint.className = "mod-thumb-hint";
+      zoomHint.textContent = "Открыть";
+      thumbWrap.append(img, zoomHint);
+      thumbWrap.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const lb = document.getElementById("site-lightbox");
+        const titleEl = document.getElementById("site-lightbox-title");
+        const imgEl = document.getElementById("site-lightbox-img");
+        if (lb && titleEl && imgEl) {
+          titleEl.textContent = mod.name;
+          imgEl.src = url;
+          imgEl.alt = mod.name;
+          lb.hidden = false;
+        }
+      });
+      card.append(thumbWrap);
+    }
+
+    const body = document.createElement("div");
+    body.className = "mod-card-body";
 
     const head = document.createElement("div");
     head.className = "mod-card-head";
@@ -207,32 +239,17 @@
 
     (mod.dependencies || []).forEach((depId) => {
       const depTag = document.createElement("span");
-      depTag.className = "mod-tag mod-tag-dep mono";
-      depTag.textContent = `Требует: ${getModTitleById(depId)}`;
+      depTag.className = "mod-tag mod-tag-dep";
+      const dot = document.createElement("span");
+      dot.className = "mod-dep-dot";
+      const txt = document.createElement("span");
+      txt.textContent = getModTitleById(depId);
+      depTag.append(dot, txt);
       meta.append(depTag);
     });
 
-    if (mod.preview) {
-      const pbtn = document.createElement("button");
-      pbtn.type = "button";
-      pbtn.className = "mod-preview-btn";
-      pbtn.textContent = "Скрин";
-      pbtn.addEventListener("click", (e) => {
-        e.stopPropagation();
-        const lb = document.getElementById("site-lightbox");
-        const titleEl = document.getElementById("site-lightbox-title");
-        const imgEl = document.getElementById("site-lightbox-img");
-        if (lb && titleEl && imgEl) {
-          titleEl.textContent = mod.name;
-          imgEl.src = mod.preview.startsWith("http") ? mod.preview : `./${mod.preview}`;
-          imgEl.alt = mod.name;
-          lb.hidden = false;
-        }
-      });
-      meta.append(pbtn);
-    }
-
-    card.append(head, desc, meta);
+    body.append(head, desc, meta);
+    card.append(body);
     return card;
   }
 
