@@ -1,292 +1,713 @@
 {
-  "schemaVersion": 1,
-  "modpackName": "Onter Modpack",
-  "modpackVersion": "0.2.0",
-  "wotVersion": "2.4.2.2",
-  "updatedAt": "2026-12-19",
-  "mods": [
-    {
-      "id": "me.onter.quick_exit",
-      "name": "Выход по F4",
-      "category": "Свои",
-      "version": "1.0.0",
-      "file": "me.onter.quick_exit_1.0.0.wotmod",
-      "size": 6325,
-      "sha256": "2580aa7ed9381d9167be8fe209d8790892f6f2c172527eac82f29d56203150ad",
-      "description": "Мгновенный выход в ангар по F4 после уничтожения, двойное нажатие пока жив",
-      "hint": "Ускоряет выход в ангар и бережёт от случайного нажатия",
-      "dependencies": [],
-      "downloadUrl": "",
-      "defaultEnabled": true
-    },
-    {
-      "id": "me.onter.platoon_ready",
-      "name": "Защита взвода",
-      "category": "Свои",
-      "version": "1.0.0",
-      "file": "me.onter.platoon_ready_1.0.0.wotmod",
-      "size": 4904,
-      "sha256": "23f06aee32e65b75e93af8594f769833d752134decd8cc523d5e50068c075a0a",
-      "description": "Показывает кнопку Готов у командира, пока все совзводные не будут готовы",
-      "hint": "Защищает от случайного выхода в бой без готового взвода",
-      "dependencies": [],
-      "downloadUrl": "",
-      "defaultEnabled": true
-    },
-    {
-      "id": "me.onter.extra_style_filters",
-      "name": "Фильтры стилей",
-      "category": "Свои",
-      "version": "1.0.0",
-      "file": "me.onter.extra_style_filters_1.0.0.wotmod",
-      "size": 30783,
-      "sha256": "c2ff4476a582ba9bae696e68963f76f3c49a9432583aaaf72b7cc42f24292316",
-      "description": "Поиск по названию, избранное, продажа, только текущий танк и снятие стиля с другого танка",
-      "hint": "Открытый мод. Работает прямо в окне фильтров кастомизации",
-      "dependencies": [],
-      "downloadUrl": "",
-      "defaultEnabled": true,
-      "preview": "assets/mods/me.onter.extra_style_filters.jpg"
-    },
-    {
-      "id": "me.onter.extra_tank_filters",
-      "name": "Фильтры техники",
-      "category": "Свои",
-      "version": "1.0.0",
-      "file": "me.onter.extra_tank_filters_1.0.0.wotmod",
-      "size": 43324,
-      "sha256": "358babbac09ae5ed120009ad9d22193421ef9874ad8c7dac5e741b8d21be9cb6",
-      "description": "6 доп. кнопок в фильтрах ангара: фарм, льготы, полевая, прокачка, экипаж, 3D-стиль",
-      "hint": "Требует OpenWG Gameface",
-      "dependencies": [
-        "net.openwg.gameface"
-      ],
-      "downloadUrl": "",
-      "defaultEnabled": true,
-      "preview": "assets/mods/me.onter.extra_tank_filters.jpg"
-    },
-    {
-      "id": "me.poliroid.battlehits",
-      "name": "Battle Hits",
-      "category": "Бой и аналитика",
-      "version": "2.4.3",
-      "file": "me.poliroid.battlehits.wotmod",
-      "size": 11240571,
-      "sha256": "20a2a945c814584f26c2793bcf5eb0a4b001ac6309a5951c2bbb5557f3ca5291",
-      "description": "Просмотр всех полученных и нанесённых попаданий в ангаре",
-      "hint": "Полезно для разбора пробитий и ошибок после боя",
-      "dependencies": [],
-      "downloadUrl": "",
-      "defaultEnabled": true,
-      "preview": "assets/mods/me.poliroid.battlehits.jpg"
-    },
-    {
-      "id": "oldskool.players_panel_hp",
-      "name": "HP в ушах команд",
-      "category": "Бой и аналитика",
-      "version": "1.4.0",
-      "file": "oldskool.players_panel_hp_1.4.0.wotmod",
-      "size": 91797,
-      "sha256": "cadf61b13d31fabd42ab5ae561ea934b1dd4141a7b31424134a22a77ee919326",
-      "description": "Показывает очки прочности союзников и врагов в панелях команд",
-      "hint": "Требует modscore OldSkool",
-      "dependencies": [
-        "oldskool.modscore"
-      ],
-      "downloadUrl": "",
-      "defaultEnabled": true,
-      "preview": "assets/mods/oldskool.players_panel_hp.jpg"
-    },
-    {
-      "id": "me.poliroid.pmod",
-      "name": "PMOD",
-      "category": "Бой и аналитика",
-      "version": "1.81.18",
-      "file": "me.poliroid.pmod_1.81.18.wotmod",
-      "size": 1301915,
-      "sha256": "23a6039a5c639310703d85f5c59ebf39caa8f1f1eeb1eaf2d719180cc348c252",
-      "description": "Комплекс боевых улучшений: зум, камера, статистика сессии и прочее",
-      "hint": "Настройки лежат в mods/configs/pmod",
-      "dependencies": [],
-      "downloadUrl": "",
-      "defaultEnabled": true,
-      "preview": "assets/mods/me.poliroid.pmod.jpg"
-    },
-    {
-      "id": "tv.lebwa.gunmarks",
-      "name": "Отметки на орудии",
-      "category": "Бой и аналитика",
-      "version": "1.4.02",
-      "file": "tv.lebwa.gunmarks_1.4.02.wotmod",
-      "size": 192167,
-      "sha256": "26bf187a0c51fd67c23e8f7b7b3ff0f603c0cb3f5da0d9677868bfb89559784d",
-      "description": "Счётчик процента отметок прямо в бою",
-      "hint": "Помогает отслеживать прогресс отметок в реальном времени",
-      "dependencies": [],
-      "downloadUrl": "",
-      "defaultEnabled": true,
-      "preview": "assets/mods/tv.lebwa.gunmarks.jpg"
-    },
-    {
-      "id": "Aslain.ClanRewardsAutoClaim",
-      "name": "Автосбор клановых наград",
-      "category": "Интерфейс и удобство",
-      "version": "1.0.1",
-      "file": "aslain.clanrewardsautoclaim_1.0.1.wotmod",
-      "size": 43365,
-      "sha256": "c98889f4d61ef413e4358e2e63721c571d21fb599a01ab344d69b101a2b97af5",
-      "description": "Автоматически забирает готовые награды кланового снабжения в ангаре",
-      "hint": "Удобно, чтобы награды не сгорали",
-      "dependencies": [],
-      "downloadUrl": "",
-      "defaultEnabled": true,
-      "preview": "assets/mods/Aslain.ClanRewardsAutoClaim.jpg"
-    },
-    {
-      "id": "pet.auto.claim",
-      "name": "Автосбор подарков питомца",
-      "category": "Интерфейс и удобство",
-      "version": "2.0.5",
-      "file": "gravity.pet_gift_auto_claim.2.4.1.1.2.0.5.wotmod",
-      "size": 32213,
-      "sha256": "3ad607db673958e7bbfb2b29bc79fc334eb83619daf1e0f76b5451d6abae89bd",
-      "description": "Автоматически взаимодействует с питомцем и забирает лут в ангаре",
-      "hint": "Экономит клики в ангаре",
-      "dependencies": [],
-      "downloadUrl": "",
-      "defaultEnabled": true,
-      "preview": "assets/mods/pet.auto.claim.jpg"
-    },
-    {
-      "id": "aslain.modmenu",
-      "name": "Меню настроек модов",
-      "category": "Интерфейс и удобство",
-      "version": "2.1.19",
-      "file": "aslain.modmenu_2.1.19.wotmod",
-      "size": 1377739,
-      "sha256": "0004086342a25e148e44ed8bc477f5c5f2ba7ab0bf585d0d55e5428e3e08fe1d",
-      "description": "Единое окно настроек модов в ангаре (Gameface)",
-      "hint": "Требует OpenWG Gameface",
-      "dependencies": [
-        "net.openwg.gameface"
-      ],
-      "downloadUrl": "",
-      "defaultEnabled": true,
-      "preview": "assets/mods/aslain.modmenu.jpg"
-    },
-    {
-      "id": "aslain.modssettingsbridge",
-      "name": "Мост настроек модов",
-      "category": "Интерфейс и удобство",
-      "version": "1.0.3",
-      "file": "aslain.modssettingsbridge_1.0.3.wotmod",
-      "size": 38018,
-      "sha256": "99de77647445d6a3f6877f7ad373bac039c1c02f475ab12fb446551544ade467",
-      "description": "Перенаправляет старые моды modsSettingsApi в новое меню настроек",
-      "hint": "Нужен для совместимости настроек",
-      "dependencies": [
-        "aslain.modmenu"
-      ],
-      "downloadUrl": "",
-      "defaultEnabled": true
-    },
-    {
-      "id": "Sh0kerix",
-      "name": "Sh0kerix",
-      "category": "Прочие",
-      "version": "1.0.0",
-      "file": "Sh0kerix.wotmod",
-      "size": 34651,
-      "sha256": "85c4f75ce739991e688b2725596062ac51f2bf1cc6678e0a3d3fffb5c9bbac01",
-      "description": "Локальный установленный пакет Sh0kerix.wotmod",
-      "hint": "Добавлен из твоей текущей папки модов",
-      "dependencies": [],
-      "downloadUrl": "",
-      "defaultEnabled": true
-    },
-    {
-      "id": "sixthsense_core",
-      "name": "SixthSense Core",
-      "category": "Прочие",
-      "version": "0.0.1",
-      "file": "sixthsense_core_0.0.1.wotmod",
-      "size": 19557,
-      "sha256": "648dde4b83c50b2e7251e13fcee406df473e254df728b884da7b15549428d6ea",
-      "description": "Локальный пакет sixthsense_core_0.0.1.wotmod",
-      "hint": "Добавлен из твоей текущей папки модов",
-      "dependencies": [],
-      "downloadUrl": "",
-      "defaultEnabled": true
-    },
-    {
-      "id": "oldskool.modscore",
-      "name": "OldSkool ModsCore",
-      "category": "Библиотеки",
-      "version": "1.4.1",
-      "file": "oldskool.modscore_1.4.1.wotmod",
-      "size": 233490,
-      "sha256": "ad90ebbb9339b7b6c9113895fe3e161cbeedec0c8bf3eb55e287684b67c77183",
-      "description": "Служебная библиотека настроек для модов OldSkool",
-      "hint": "Не выключай, если включены моды OldSkool",
-      "dependencies": [],
-      "downloadUrl": "",
-      "defaultEnabled": true
-    },
-    {
-      "id": "net.openwg.common",
-      "name": "OpenWG Common",
-      "category": "Библиотеки",
-      "version": "2.9.0.0000",
-      "file": "net.openwg/net.openwg.common_2.9.0.0000.wotmod",
-      "size": 8030734,
-      "sha256": "0511c2629b00f25610ac1157ff08c409aaa2c007ef134a2ed6e1d5daba7553e4",
-      "description": "Базовая библиотека OpenWG (включая настройки GPU и FPS неактивного окна)",
-      "hint": "Не выключай, если нужны OpenWG-моды",
-      "dependencies": [],
-      "downloadUrl": "",
-      "defaultEnabled": true
-    },
-    {
-      "id": "net.openwg.gameface",
-      "name": "OpenWG Gameface",
-      "category": "Библиотеки",
-      "version": "1.2.2",
-      "file": "net.openwg/net.openwg.gameface_1.2.2.wotmod",
-      "size": 48445,
-      "sha256": "2bb65f28663e3ab34b5a1102a1bbd1f6e17a65e1f6a898a8645c4ab732b50184",
-      "description": "Загрузчик Gameface-модов и инъекций в новый интерфейс ангара",
-      "hint": "Обязателен для фильтров техники и меню настроек",
-      "dependencies": [],
-      "downloadUrl": "",
-      "defaultEnabled": true
-    },
-    {
-      "id": "net.openwg.fix.battleresultscache",
-      "name": "Фикс кэша результатов боя",
-      "category": "Библиотеки",
-      "version": "1.9.0",
-      "file": "net.openwg/net.openwg.fix.battleresultscache_1.9.0.wotmod",
-      "size": 6563,
-      "sha256": "a98a724e5dac3a1147a0a99a0ba20866db33dcc1378b412e036998170c0f06ab",
-      "description": "Исправляет баги кэширования послебоевой статистики",
-      "hint": "Служебный фикс стабильности",
-      "dependencies": [],
-      "downloadUrl": "",
-      "defaultEnabled": true
-    },
-    {
-      "id": "net.openwg.fix.battleresultsreplays",
-      "name": "Фикс результатов в реплеях",
-      "category": "Библиотеки",
-      "version": "1.1.0",
-      "file": "net.openwg/net.openwg.fix.battleresultsreplays_1.1.0.wotmod",
-      "size": 14404,
-      "sha256": "98a3eb1c509b33c247abf65b99bae40d77873e8b4f2ec58237b711f2a7228f2a",
-      "description": "Исправляет отображение результатов боя при просмотре реплеев",
-      "hint": "Служебный фикс стабильности",
-      "dependencies": [],
-      "downloadUrl": "",
-      "defaultEnabled": true
-    }
-  ]
+    "schemaVersion":  2,
+    "modpackName":  "Onter Modpack",
+    "modpackVersion":  "0.3.0",
+    "wotVersion":  "2.4.2.2",
+    "updatedAt":  "2026-12-22",
+    "mods":  [
+                 {
+                     "id":  "me.onter.quick_exit",
+                     "name":  "Выход по F4",
+                     "category":  "Свои",
+                     "version":  "1.0.0",
+                     "file":  "me.onter.quick_exit_1.0.0.wotmod",
+                     "size":  6325,
+                     "sha256":  "2580aa7ed9381d9167be8fe209d8790892f6f2c172527eac82f29d56203150ad",
+                     "description":  "Мгновенный выход в ангар по нажатию F4 после уничтожения. Пока танк жив — срабатывает только по двойному нажатию, чтобы не выйти случайно.",
+                     "hint":  "Работает в любом бою, не требует настроек.",
+                     "dependencies":  [
+
+                                      ],
+                     "downloadUrl":  "",
+                     "author":  "Onter",
+                     "authorUrl":  "",
+                     "defaultEnabled":  true
+                 },
+                 {
+                     "id":  "me.onter.platoon_ready",
+                     "name":  "Защита взвода",
+                     "category":  "Свои",
+                     "version":  "1.0.0",
+                     "file":  "me.onter.platoon_ready_1.0.0.wotmod",
+                     "size":  4904,
+                     "sha256":  "23f06aee32e65b75e93af8594f769833d752134decd8cc523d5e50068c075a0a",
+                     "description":  "Показывает кнопку «Готов» у командира взвода, пока все совзводные не подтвердят готовность.",
+                     "hint":  "Защищает от случайного старта боя с неготовым взводом.",
+                     "dependencies":  [
+
+                                      ],
+                     "downloadUrl":  "",
+                     "author":  "Onter",
+                     "authorUrl":  "",
+                     "defaultEnabled":  true
+                 },
+                 {
+                     "id":  "me.onter.extra_style_filters",
+                     "name":  "Фильтры стилей",
+                     "category":  "Свои",
+                     "version":  "1.0.0",
+                     "file":  "me.onter.extra_style_filters_1.0.0.wotmod",
+                     "size":  30783,
+                     "sha256":  "c2ff4476a582ba9bae696e68963f76f3c49a9432583aaaf72b7cc42f24292316",
+                     "description":  "Поиск по названию, избранное через ПКМ, фильтр продаваемых стилей, только для текущего танка и быстрое снятие стиля с другой машины.",
+                     "hint":  "Открытый мод. Встраивается прямо в нативное окно фильтров кастомизации.",
+                     "dependencies":  [
+
+                                      ],
+                     "downloadUrl":  "",
+                     "author":  "Onter",
+                     "authorUrl":  "",
+                     "defaultEnabled":  true,
+                     "preview":  "assets/mods/me.onter.extra_style_filters.jpg",
+                     "previews":  [
+                                      "assets/mods/me.onter.extra_style_filters.jpg"
+                                  ]
+                 },
+                 {
+                     "id":  "me.onter.extra_tank_filters",
+                     "name":  "Фильтры техники",
+                     "category":  "Свои",
+                     "version":  "1.0.0",
+                     "file":  "me.onter.extra_tank_filters_1.0.0.wotmod",
+                     "size":  43324,
+                     "sha256":  "358babbac09ae5ed120009ad9d22193421ef9874ad8c7dac5e741b8d21be9cb6",
+                     "description":  "6 дополнительных кнопок в фильтрах ангара: фарм, льготы, непрокачанная полевая (VI–X), есть что качать (вкл. XI ур.), неполный экипаж, 3D-стиль.",
+                     "hint":  "Требует OpenWG Gameface.",
+                     "dependencies":  [
+                                          "net.openwg.gameface"
+                                      ],
+                     "downloadUrl":  "",
+                     "author":  "Onter",
+                     "authorUrl":  "",
+                     "defaultEnabled":  true,
+                     "preview":  "assets/mods/me.onter.extra_tank_filters.jpg",
+                     "previews":  [
+                                      "assets/mods/me.onter.extra_tank_filters.jpg"
+                                  ]
+                 },
+                 {
+                     "id":  "me.onter.banners_manager",
+                     "name":  "Менеджер баннеров",
+                     "category":  "Свои",
+                     "version":  "1.0.0",
+                     "file":  "me.onter.banners_manager_1.0.0.wotmod",
+                     "size":  42046,
+                     "sha256":  "41a61d7404a929d431402ab86345a78420e4cf9e53c3d3ac4ab946b71017a4ea",
+                     "description":  "Локальный пользовательский мод управления баннерами в ангаре.",
+                     "hint":  "Добавлен из твоей текущей папки модов 2.4.2.2.",
+                     "dependencies":  [
+
+                                      ],
+                     "downloadUrl":  "",
+                     "author":  "Onter",
+                     "authorUrl":  "",
+                     "defaultEnabled":  true
+                 },
+                 {
+                     "id":  "sagtary.fps_ping",
+                     "name":  "FPS, пинг и лаг",
+                     "category":  "Бой и аналитика",
+                     "version":  "1.1.0",
+                     "file":  "sagtary.fps_ping_1.1.0.wotmod",
+                     "size":  59502,
+                     "sha256":  "0186924d45ea581ab208b19319aee95af0f30a391c91b9f656332d9244dc5019",
+                     "description":  "Заменяет игровую панель FPS и пинга одной строкой в левом верхнем углу. Удерживай Alt для графиков FPS и пинга за 30 секунд, 1% low FPS и истории задержек.",
+                     "hint":  "Индикатор лага использует сигнал самой игры — высокий пинг сам по себе не зажигает его красным.",
+                     "dependencies":  [
+
+                                      ],
+                     "downloadUrl":  "https://repo.aslain.com/wot_modmanager/Files/LAG_indicators/LAG_indicators_fps_ping_lag_287ad09c.zip",
+                     "author":  "Sagtary",
+                     "authorUrl":  "https://wgmods.net/8015/",
+                     "defaultEnabled":  true,
+                     "preview":  "assets/mods/sagtary.fps_ping_1.jpg",
+                     "previews":  [
+                                      "assets/mods/sagtary.fps_ping_1.jpg",
+                                      "assets/mods/sagtary.fps_ping_2.jpg",
+                                      "assets/mods/sagtary.fps_ping_3.jpg"
+                                  ]
+                 },
+                 {
+                     "id":  "hyster.damage_stickers",
+                     "name":  "Цветные следы попаданий",
+                     "category":  "Бой и аналитика",
+                     "version":  "5.0",
+                     "file":  "Damage-Sticker-V5-Hyster.wotmod",
+                     "size":  10341210,
+                     "sha256":  "e559cc58af17ae32626125800a3bfe83e4a5bbdf47af4431e9ef323ecf3c2dbd",
+                     "description":  "Заменяет стандартные следы попаданий (декали повреждений) на броне танков хорошо заметными зелёными и красными отметками.",
+                     "hint":  "Вариант V5 (зелёные и красные).",
+                     "dependencies":  [
+
+                                      ],
+                     "downloadUrl":  "https://repo.aslain.com/wot_modmanager/Files/ColoredDamageStickers/ColoredDamageStickers_v1_b264fb0b.zip",
+                     "author":  "Hyster",
+                     "authorUrl":  "",
+                     "defaultEnabled":  true,
+                     "preview":  "assets/mods/hyster.damage_stickers.jpg",
+                     "previews":  [
+                                      "assets/mods/hyster.damage_stickers.jpg"
+                                  ]
+                 },
+                 {
+                     "id":  "pruszko.responsive_reticle",
+                     "name":  "Чувствительный прицел",
+                     "category":  "Бой и аналитика",
+                     "version":  "1.0.12",
+                     "file":  "pruszko.responsive_reticle_1.0.12.wotmod",
+                     "size":  21338,
+                     "sha256":  "97586a5ecaa389a130e48fdef1c32985527de152e312725737d78e73a3156ddd",
+                     "description":  "Увеличивает частоту обновления клиентского прицела, уменьшая задержку реакции на движение мыши (примерно со 100 мс до 1 мс) и убирая краткую остановку прицела после выстрела.",
+                     "hint":  "Не помогает целиться и не притягивает прицел к целям. Отключён в реплеях.",
+                     "dependencies":  [
+
+                                      ],
+                     "downloadUrl":  "https://repo.aslain.com/wot_modmanager/Files/Camera/Camera_Sight_Responsive_Reticle_4aab9b9e.zip",
+                     "author":  "Pruszko",
+                     "authorUrl":  "https://wgmods.net/7413/",
+                     "defaultEnabled":  true,
+                     "preview":  "assets/mods/pruszko.responsive_reticle.jpg",
+                     "previews":  [
+                                      "assets/mods/pruszko.responsive_reticle.jpg"
+                                  ]
+                 },
+                 {
+                     "id":  "aslain.hitmarkerpro",
+                     "name":  "Hitmarker Pro",
+                     "category":  "Бой и аналитика",
+                     "version":  "1.1.08",
+                     "file":  "aslain.hitmarkerpro_1.1.08.wotmod",
+                     "size":  355865,
+                     "sha256":  "61f6a256f684e8934cb8408c1fe202c381c6387716885ba4614d86344ad0d60a",
+                     "description":  "Показывает маркер попадания на прицеле при нанесении урона. Свой цвет для урона (белый), пожара (оранжевый) и уничтожения (красный), настройка размера и звука в меню модов.",
+                     "hint":  "Требует Меню модов, Мост настроек и OpenWG Gameface.",
+                     "dependencies":  [
+                                          "aslain.modmenu",
+                                          "aslain.modssettingsbridge",
+                                          "net.openwg.gameface"
+                                      ],
+                     "downloadUrl":  "https://repo.aslain.com/wot_modmanager/Files/crosshairs/crosshairs_HitmarkerPro_830299bc.zip",
+                     "author":  "Aslain",
+                     "authorUrl":  "https://wgmods.net/7736/",
+                     "defaultEnabled":  true,
+                     "preview":  "assets/mods/aslain.hitmarkerpro_1.jpg",
+                     "previews":  [
+                                      "assets/mods/aslain.hitmarkerpro_1.jpg",
+                                      "assets/mods/aslain.hitmarkerpro_2.jpg",
+                                      "assets/mods/aslain.hitmarkerpro_3.jpg"
+                                  ]
+                 },
+                 {
+                     "id":  "champi.artyreadywarning",
+                     "name":  "Готовность артиллерии",
+                     "category":  "Бой и аналитика",
+                     "version":  "0.76.003",
+                     "file":  "champi.artyreadywarning_0.76.003.wotmod",
+                     "size":  93839,
+                     "sha256":  "2067c177c7eda0218cc3dd035f211f36a33becbb202e6abe561399ea0b1279b1",
+                     "description":  "Оценивает ориентировочное время перезарядки вражеской САУ по игровым событиям (урон, попадания) и предупреждает о возможном выстреле. Не является таймером перезарядки в реальном времени.",
+                     "hint":  "Ограничение автора: работает при 1 вражеской САУ и без барабанного Bat.-Châtillon 155 58. Код .pyc обфусцирован.",
+                     "dependencies":  [
+                                          "aslain.modmenu",
+                                          "champi.settingsgui",
+                                          "net.openwg.gameface"
+                                      ],
+                     "downloadUrl":  "https://repo.aslain.com/wot_modmanager/Files/AimHelpingMods/AimHelpingMods_artyreadywarning_0a0237a1.zip",
+                     "author":  "CHAMPi",
+                     "authorUrl":  "https://wgmods.net/7066/",
+                     "defaultEnabled":  true,
+                     "preview":  "assets/mods/champi.artyreadywarning_1.jpg",
+                     "previews":  [
+                                      "assets/mods/champi.artyreadywarning_1.jpg",
+                                      "assets/mods/champi.artyreadywarning_2.jpg",
+                                      "assets/mods/champi.artyreadywarning_3.jpg"
+                                  ]
+                 },
+                 {
+                     "id":  "oldskool.players_panel_hp",
+                     "name":  "HP на панели игроков",
+                     "category":  "Бой и аналитика",
+                     "version":  "1.4.1",
+                     "file":  "oldskool/oldskool.players_panel_hp_1.4.1.wotmod",
+                     "size":  127876,
+                     "sha256":  "1add1b1098460ef99c89f370e865696068c936feea6cb7551e6d63e616969202",
+                     "description":  "Показывает точный остаток прочности союзников и противников прямо в ушах команд. Параметры настраиваются в меню модов в Ангаре.",
+                     "hint":  "Требует OldSkool PlayersPanel API, Меню модов, Мост настроек и OpenWG Gameface.",
+                     "dependencies":  [
+                                          "oldskool.playerspanel_api",
+                                          "aslain.modmenu",
+                                          "aslain.modssettingsbridge",
+                                          "net.openwg.gameface"
+                                      ],
+                     "downloadUrl":  "https://repo.aslain.com/wot_modmanager/Files/Player_Panels/Player_Panels_OldSkool_e282b57f.zip",
+                     "author":  "OldSkool",
+                     "authorUrl":  "https://github.com/deadhat/wotmods-public",
+                     "defaultEnabled":  true,
+                     "preview":  "assets/mods/oldskool.players_panel_hp.jpg",
+                     "previews":  [
+                                      "assets/mods/oldskool.players_panel_hp.jpg"
+                                  ]
+                 },
+                 {
+                     "id":  "sagtary.armor_hits",
+                     "name":  "Попадания по броне 3D",
+                     "category":  "Бой и аналитика",
+                     "version":  "1.4.0",
+                     "file":  "sagtary.armor_hits_1.4.0.wotmod",
+                     "size":  574165,
+                     "sha256":  "48ca7d4d25e61181c483d992282c66218d69b1b89e039aaf24075be035a5a5c6",
+                     "description":  "Показывает попадания из боёв на 3D-модели танка в Ангаре (вместо старого Battle Hits): наложение шанса пробития, 3D-траектория, вид стрелявшего, повреждённые модули и подробности выстрела.",
+                     "hint":  "Кнопка «Попадания по броне 3D» находится в меню модов в Ангаре. Требует Меню модов и OpenWG Gameface.",
+                     "dependencies":  [
+                                          "aslain.modmenu",
+                                          "net.openwg.gameface"
+                                      ],
+                     "downloadUrl":  "https://repo.aslain.com/wot_modmanager/Files/GarageMods/GarageMods_armor_hits_e5cfdc2e.zip",
+                     "author":  "Sagtary",
+                     "authorUrl":  "https://wgmods.net/8076/",
+                     "defaultEnabled":  true,
+                     "preview":  "assets/mods/sagtary.armor_hits_1.jpg",
+                     "previews":  [
+                                      "assets/mods/sagtary.armor_hits_1.jpg",
+                                      "assets/mods/sagtary.armor_hits_2.jpg",
+                                      "assets/mods/sagtary.armor_hits_3.jpg"
+                                  ]
+                 },
+                 {
+                     "id":  "aslain.critzonedecals",
+                     "name":  "Декали уязвимых зон",
+                     "category":  "Бой и аналитика",
+                     "version":  "1.1.08",
+                     "file":  "aslain.critzonedecals_1.1.08.wotmod",
+                     "size":  8545357,
+                     "sha256":  "2f15042503966c182cff1c7538ec24219de8a587026aa5ed6a8e64ee887590ac",
+                     "description":  "При наведении прицела отображает на броне цветные метки боеукладки, бака, двигателя, экипажа и уязвимых лючков. 4 стиля отображения, автообновление базы зон в фоне.",
+                     "hint":  "Внимание: после боя отправляет Aslain анонимные данные о попаданиях (без ников и ID аккаунта) для обновления базы зон.",
+                     "dependencies":  [
+                                          "aslain.critzonedecals.zones",
+                                          "critzonedecals.estet_data",
+                                          "aslain.modmenu",
+                                          "aslain.modssettingsbridge",
+                                          "net.openwg.gameface"
+                                      ],
+                     "downloadUrl":  "https://repo.aslain.com/WoT/CritZoneDecals_1.1.08_2.4.2.2.7z",
+                     "author":  "Aslain",
+                     "authorUrl":  "https://wgmods.net/8347/",
+                     "defaultEnabled":  true,
+                     "preview":  "assets/mods/aslain.critzonedecals_2.jpg",
+                     "previews":  [
+                                      "assets/mods/aslain.critzonedecals_2.jpg",
+                                      "assets/mods/aslain.critzonedecals_1.jpg"
+                                  ]
+                 },
+                 {
+                     "id":  "me.poliroid.pmod",
+                     "name":  "PMOD",
+                     "category":  "Бой и аналитика",
+                     "version":  "1.81.18",
+                     "file":  "me.poliroid.pmod_1.81.18.wotmod",
+                     "size":  1301915,
+                     "sha256":  "23a6039a5c639310703d85f5c59ebf39caa8f1f1eeb1eaf2d719180cc348c252",
+                     "description":  "Комплекс боевых улучшений: зум, командирская камера, отключение тряски и затемнения в снайперском режиме, сессионная статистика.",
+                     "hint":  "Настройки лежат в mods/configs/pmod.",
+                     "dependencies":  [
+
+                                      ],
+                     "downloadUrl":  "",
+                     "author":  "POLIROID",
+                     "authorUrl":  "",
+                     "defaultEnabled":  true,
+                     "preview":  "assets/mods/me.poliroid.pmod.jpg",
+                     "previews":  [
+                                      "assets/mods/me.poliroid.pmod.jpg"
+                                  ]
+                 },
+                 {
+                     "id":  "tv.lebwa.gunmarks",
+                     "name":  "Отметки на орудии",
+                     "category":  "Бой и аналитика",
+                     "version":  "1.4.02",
+                     "file":  "tv.lebwa.gunmarks_1.4.02.wotmod",
+                     "size":  192167,
+                     "sha256":  "26bf187a0c51fd67c23e8f7b7b3ff0f603c0cb3f5da0d9677868bfb89559784d",
+                     "description":  "Счётчик процента отметок на орудии в реальном времени в бою и сводка требований в ангаре.",
+                     "hint":  "Помогает отслеживать прогресс к 65%, 85% и 95% прямо в бою.",
+                     "dependencies":  [
+
+                                      ],
+                     "downloadUrl":  "",
+                     "author":  "LeBwa",
+                     "authorUrl":  "",
+                     "defaultEnabled":  true,
+                     "preview":  "assets/mods/tv.lebwa.gunmarks.jpg",
+                     "previews":  [
+                                      "assets/mods/tv.lebwa.gunmarks.jpg"
+                                  ]
+                 },
+                 {
+                     "id":  "oldskool.masterys_in_hangar",
+                     "name":  "Знаки классности в Ангаре",
+                     "category":  "Интерфейс и удобство",
+                     "version":  "1.3.2",
+                     "file":  "oldskool/oldskool.masterys_in_hangar_1.3.2.wotmod",
+                     "size":  207431,
+                     "sha256":  "3bf3017fbed196dd5de938fa3b5450b5a8a41e3c6d64f36e15b8ca61ac382ecf",
+                     "description":  "Показывает точные требования по чистому опыту для знаков классности (3, 2, 1 степень и Мастер) выбранного танка прямо в Ангаре.",
+                     "hint":  "Требует Меню модов, Мост настроек и OpenWG Gameface.",
+                     "dependencies":  [
+                                          "aslain.modmenu",
+                                          "aslain.modssettingsbridge",
+                                          "net.openwg.gameface"
+                                      ],
+                     "downloadUrl":  "https://repo.aslain.com/wot_modmanager/Files/GarageMods/GarageMods_Garage_Mastery_OldSkool_9eb47069.zip",
+                     "author":  "OldSkool",
+                     "authorUrl":  "https://github.com/deadhat/wotmods-public",
+                     "defaultEnabled":  true,
+                     "preview":  "assets/mods/oldskool.masterys_in_hangar.jpg",
+                     "previews":  [
+                                      "assets/mods/oldskool.masterys_in_hangar.jpg"
+                                  ]
+                 },
+                 {
+                     "id":  "gravity.battle_timing_results",
+                     "name":  "Время боя в результатах",
+                     "category":  "Интерфейс и удобство",
+                     "version":  "1.0.1",
+                     "file":  "gravity.battle_timing_results.2.4.2.2.1.0.1.wotmod",
+                     "size":  15186,
+                     "sha256":  "c36da86e6ffdee6674c51b21c9127893b96045fc0f77cfe8e460acb407006706",
+                     "description":  "Показывает в результатах Случайного боя его полную длительность и время уничтожения вашей машины (или «Выжил»).",
+                     "hint":  "Требует OpenWG Gameface.",
+                     "dependencies":  [
+                                          "net.openwg.gameface"
+                                      ],
+                     "downloadUrl":  "https://repo.aslain.com/wot_modmanager/Files/GarageMods/GarageMods_Battle_Timing_Results_aabbb4d1.zip",
+                     "author":  "Gravity_Assist",
+                     "authorUrl":  "https://wgmods.net/8083/",
+                     "defaultEnabled":  true,
+                     "preview":  "assets/mods/gravity.battle_timing_1.jpg",
+                     "previews":  [
+                                      "assets/mods/gravity.battle_timing_1.jpg",
+                                      "assets/mods/gravity.battle_timing_2.jpg"
+                                  ]
+                 },
+                 {
+                     "id":  "com.14th_ua.garageprogressbar",
+                     "name":  "Полоса прогресса в Ангаре",
+                     "category":  "Интерфейс и удобство",
+                     "version":  "12.0.0",
+                     "file":  "com.14th_ua.garageprogressbar_12.0.0.wotmod",
+                     "size":  336243,
+                     "sha256":  "271c36aaa7c765447554654be5f5ab5b81618429e58e908dfb14a198c5f20e79",
+                     "description":  "Тонкая полоса прогресса в стиле игры: показывает исследования, полевую модернизацию, уровни элитности, награды и улучшения XI уровня с кликом для прокачки.",
+                     "hint":  "Требует Меню модов, Мост настроек и OpenWG Gameface.",
+                     "dependencies":  [
+                                          "aslain.modmenu",
+                                          "aslain.modssettingsbridge",
+                                          "net.openwg.gameface"
+                                      ],
+                     "downloadUrl":  "https://repo.aslain.com/wot_modmanager/Files/GarageMods/GarageMods_researchprogressbar_14th_ua_ad750f95.zip",
+                     "author":  "14th_ua",
+                     "authorUrl":  "https://wgmods.net/7740/",
+                     "defaultEnabled":  true,
+                     "preview":  "assets/mods/com.14th_ua.garageprogressbar_1.jpg",
+                     "previews":  [
+                                      "assets/mods/com.14th_ua.garageprogressbar_1.jpg",
+                                      "assets/mods/com.14th_ua.garageprogressbar_2.jpg",
+                                      "assets/mods/com.14th_ua.garageprogressbar_3.jpg"
+                                  ]
+                 },
+                 {
+                     "id":  "zanju.campaigntracker",
+                     "name":  "Отслеживание кампании",
+                     "category":  "Интерфейс и удобство",
+                     "version":  "1.3.6",
+                     "file":  "zanju.campaigntracker_1.3.6.wotmod",
+                     "size":  334973,
+                     "sha256":  "9f319d54f5c09b79210566f0fb4fd44c3c4933f89617bb6632962eef28a3e7a1",
+                     "description":  "Возвращает баннеры кампаний личных боевых задач рядом с названием танка. При наведении показывает прогресс и темп; Shift+Click — пауза, Ctrl+Click — сброс.",
+                     "hint":  "Поддерживает кампании 1, 2 и 3. Требует Меню модов и OpenWG Gameface.",
+                     "dependencies":  [
+                                          "aslain.modmenu",
+                                          "net.openwg.gameface"
+                                      ],
+                     "downloadUrl":  "https://repo.aslain.com/wot_modmanager/Files/GarageMods/GarageMods_campaigntracker_6bc2ca72.zip",
+                     "author":  "Zanju",
+                     "authorUrl":  "https://wgmods.net/7874/",
+                     "defaultEnabled":  true,
+                     "preview":  "assets/mods/zanju.campaigntracker_1.jpg",
+                     "previews":  [
+                                      "assets/mods/zanju.campaigntracker_1.jpg",
+                                      "assets/mods/zanju.campaigntracker_2.jpg"
+                                  ]
+                 },
+                 {
+                     "id":  "gravity.crew_book_auto_claim",
+                     "name":  "Автосбор учебников экипажа",
+                     "category":  "Интерфейс и удобство",
+                     "version":  "1.1.1",
+                     "file":  "gravity.crew_book_auto_claim.2.4.2.2.1.1.1.wotmod",
+                     "size":  21681,
+                     "sha256":  "bc0ddcafe7c220efe0bf4d87a84248972cb4cbb044d784675cda159f3937f63a",
+                     "description":  "Автоматически забирает учебники за накопленный опыт экипажа сверх 6 навыков. Работает в фоне без кнопок и меню со штатными уведомлениями.",
+                     "hint":  "Настройки не требуются.",
+                     "dependencies":  [
+
+                                      ],
+                     "downloadUrl":  "https://repo.aslain.com/wot_modmanager/Files/GarageMods/GarageMods_Crew_Book_Auto_Claim_48ba43bc.zip",
+                     "author":  "Gravity_Assist",
+                     "authorUrl":  "https://wgmods.net/7718/",
+                     "defaultEnabled":  true,
+                     "preview":  "assets/mods/gravity.crew_book_auto_claim.jpg",
+                     "previews":  [
+                                      "assets/mods/gravity.crew_book_auto_claim.jpg"
+                                  ]
+                 },
+                 {
+                     "id":  "Aslain.ClanRewardsAutoClaim",
+                     "name":  "Автосбор клановых наград",
+                     "category":  "Интерфейс и удобство",
+                     "version":  "1.0.1",
+                     "file":  "aslain.clanrewardsautoclaim_1.0.1.wotmod",
+                     "size":  43365,
+                     "sha256":  "c98889f4d61ef413e4358e2e63721c571d21fb599a01ab344d69b101a2b97af5",
+                     "description":  "Автоматически забирает готовые награды кланового снабжения (Tour of Duty) в ангаре.",
+                     "hint":  "Удобно, чтобы очки и награды не сгорали.",
+                     "dependencies":  [
+
+                                      ],
+                     "downloadUrl":  "",
+                     "author":  "AnNE_DoMini",
+                     "authorUrl":  "https://wgmods.net/6711/",
+                     "defaultEnabled":  true,
+                     "preview":  "assets/mods/Aslain.ClanRewardsAutoClaim.jpg",
+                     "previews":  [
+                                      "assets/mods/Aslain.ClanRewardsAutoClaim.jpg"
+                                  ]
+                 },
+                 {
+                     "id":  "pet.auto.claim",
+                     "name":  "Автосбор подарков питомца",
+                     "category":  "Интерфейс и удобство",
+                     "version":  "2.0.5",
+                     "file":  "gravity.pet_gift_auto_claim.2.4.1.1.2.0.5.wotmod",
+                     "size":  32213,
+                     "sha256":  "3ad607db673958e7bbfb2b29bc79fc334eb83619daf1e0f76b5451d6abae89bd",
+                     "description":  "Автоматически взаимодействует с питомцем в ангаре для синергии и забирает доступные подарки.",
+                     "hint":  "Экономит клики после боёв.",
+                     "dependencies":  [
+
+                                      ],
+                     "downloadUrl":  "",
+                     "author":  "Gravity_Assist",
+                     "authorUrl":  "https://wgmods.net/7438/",
+                     "defaultEnabled":  true,
+                     "preview":  "assets/mods/pet.auto.claim.jpg",
+                     "previews":  [
+                                      "assets/mods/pet.auto.claim.jpg"
+                                  ]
+                 },
+                 {
+                     "id":  "sixthsense_core",
+                     "name":  "Анимированная лампочка",
+                     "category":  "Интерфейс и удобство",
+                     "version":  "0.0.1",
+                     "file":  "sixthsense_core_0.0.1.wotmod",
+                     "size":  19557,
+                     "sha256":  "648dde4b83c50b2e7251e13fcee406df473e254df728b884da7b15549428d6ea",
+                     "description":  "Ядро кастомной анимированной иконки «Шестого чувства» (используется твоя анимация 71G1L_ на 118 кадров, 10 сек).",
+                     "hint":  "Оставлен, так как обеспечивает текущую анимацию лампочки из mods/configs/sixthSense.xml.",
+                     "dependencies":  [
+
+                                      ],
+                     "downloadUrl":  "",
+                     "author":  "Community",
+                     "authorUrl":  "",
+                     "defaultEnabled":  true
+                 },
+                 {
+                     "id":  "aslain.modmenu",
+                     "name":  "Меню настроек модов",
+                     "category":  "Интерфейс и удобство",
+                     "version":  "2.1.22",
+                     "file":  "aslain.modmenu_2.1.22.wotmod",
+                     "size":  1599117,
+                     "sha256":  "e501801e0a3b93f139951bafd3beb0a4f6c6c5f863b9fec825f3e1d71afe8933",
+                     "description":  "Единое современное окно настроек модов прямо в Ангаре (Gameface).",
+                     "hint":  "Обновлён с 2.1.19 до 2.1.22. Требует OpenWG Gameface.",
+                     "dependencies":  [
+                                          "net.openwg.gameface"
+                                      ],
+                     "downloadUrl":  "https://repo.aslain.com/wot_modmanager/Files/Common/aslain.modmenu_2.1.22_14f3a5b5.zip",
+                     "author":  "Aslain",
+                     "authorUrl":  "https://github.com/Aslain/modmenu",
+                     "defaultEnabled":  true,
+                     "preview":  "assets/mods/aslain.modmenu.jpg",
+                     "previews":  [
+                                      "assets/mods/aslain.modmenu.jpg"
+                                  ]
+                 },
+                 {
+                     "id":  "aslain.modssettingsbridge",
+                     "name":  "Мост настроек модов",
+                     "category":  "Интерфейс и удобство",
+                     "version":  "1.0.3",
+                     "file":  "aslain.modssettingsbridge_1.0.3.wotmod",
+                     "size":  62981,
+                     "sha256":  "61cbccba46dd568e36524a41c184199b256e36bc7f6ad5beb003c51b504a1514",
+                     "description":  "Перенаправляет старые моды modsSettingsApi в новое единое меню настроек модов.",
+                     "hint":  "Нужен для совместимости настроек Hitmarker Pro, OldSkool, Progress Bar и др.",
+                     "dependencies":  [
+                                          "aslain.modmenu"
+                                      ],
+                     "downloadUrl":  "https://repo.aslain.com/wot_modmanager/Files/Common/aslain.modssettingsbridge_1.0.3_4bc0a6fc.zip",
+                     "author":  "Aslain",
+                     "authorUrl":  "https://github.com/Aslain/modmenu",
+                     "defaultEnabled":  true
+                 },
+                 {
+                     "id":  "oldskool.playerspanel_api",
+                     "name":  "OldSkool PlayersPanel API",
+                     "category":  "Библиотеки",
+                     "version":  "1.0.2",
+                     "file":  "oldskool/oldskool.playerspanel_api_1.0.2.wotmod",
+                     "size":  85887,
+                     "sha256":  "df4a2d851419d732b7f92db1285a51518e025bafa3ec3a75e5cdbe5b897d0a1d",
+                     "description":  "Обязательная библиотека для мода HP на панели игроков от OldSkool (без неё мод отключается).",
+                     "hint":  "Заменил устаревший oldskool.modscore 1.4.1, который падал на WoT 2.4.2.2.",
+                     "dependencies":  [
+
+                                      ],
+                     "downloadUrl":  "https://repo.aslain.com/wot_modmanager/Files/Common/oldskool.playerspanel_api_1.0.2_a15be87d.zip",
+                     "author":  "OldSkool",
+                     "authorUrl":  "https://github.com/deadhat/wotmods-public",
+                     "defaultEnabled":  true
+                 },
+                 {
+                     "id":  "champi.settingsgui",
+                     "name":  "CHAMPi Settings GUI",
+                     "category":  "Библиотеки",
+                     "version":  "1.84.000",
+                     "file":  "champi.settingsgui_1.84.000.wotmod",
+                     "size":  1116665,
+                     "sha256":  "6a74ec7f4f6367695834fb78a9b95dca64700cdaa61b6f8291ce9f59a3bde16c",
+                     "description":  "Библиотека интерфейса настроек для модов CHAMPi.",
+                     "hint":  "Необходима для работы Arty Ready Warning.",
+                     "dependencies":  [
+
+                                      ],
+                     "downloadUrl":  "https://repo.aslain.com/wot_modmanager/Files/Common/champi.settingsgui_1.84.000_8c0b7969.zip",
+                     "author":  "CHAMPi",
+                     "authorUrl":  "",
+                     "defaultEnabled":  true
+                 },
+                 {
+                     "id":  "aslain.critzonedecals.zones",
+                     "name":  "База зон CritZoneDecals",
+                     "category":  "Библиотеки",
+                     "version":  "2026.12.21",
+                     "file":  "aslain.critzonedecals.zones_2026.12.21.wotmod",
+                     "size":  3391597,
+                     "sha256":  "ca1a590b77d23db3c065da0e8bfab01677e188dc94640ca9439368b0d7621e11",
+                     "description":  "Пакет данных с координатами критических зон модулей и экипажа для большинства танков.",
+                     "hint":  "Используется модом «Декали уязвимых зон».",
+                     "dependencies":  [
+
+                                      ],
+                     "downloadUrl":  "https://repo.aslain.com/WoT/CritZoneDecals_zones_2026.12.21.7z",
+                     "author":  "Aslain",
+                     "authorUrl":  "https://wgmods.net/8347/",
+                     "defaultEnabled":  true
+                 },
+                 {
+                     "id":  "critzonedecals.estet_data",
+                     "name":  "Текстуры CritZoneDecals",
+                     "category":  "Библиотеки",
+                     "version":  "5.0",
+                     "file":  "critzonedecals.estet_data_2.4.2.1.wotmod",
+                     "size":  2810052,
+                     "sha256":  "ee6a43e20d223ed9e096d9e67344428582f50dd7dcc5fcdac1a6e8e83eea5b36",
+                     "description":  "Визуальные стили и текстуры декалей для мода «Декали уязвимых зон».",
+                     "hint":  "Используется модом «Декали уязвимых зон».",
+                     "dependencies":  [
+
+                                      ],
+                     "downloadUrl":  "https://repo.aslain.com/WoT/CritZoneDecals_estet_5.0.7z",
+                     "author":  "Aslain",
+                     "authorUrl":  "https://wgmods.net/8347/",
+                     "defaultEnabled":  true
+                 },
+                 {
+                     "id":  "net.openwg.gameface",
+                     "name":  "OpenWG Gameface",
+                     "category":  "Библиотеки",
+                     "version":  "1.2.2",
+                     "file":  "net.openwg/net.openwg.gameface_1.2.2.wotmod",
+                     "size":  48445,
+                     "sha256":  "2bb65f28663e3ab34b5a1102a1bbd1f6e17a65e1f6a898a8645c4ab732b50184",
+                     "description":  "Загрузчик Gameface-модов и инъекций в новый интерфейс ангара.",
+                     "hint":  "Обязателен для большинства современных модов ангара и меню настроек.",
+                     "dependencies":  [
+
+                                      ],
+                     "downloadUrl":  "https://repo.aslain.com/wot_modmanager/Files/Common/net.openwg.gameface_1.2.2_79542268.zip",
+                     "author":  "OpenWG",
+                     "authorUrl":  "https://gitlab.com/openwg",
+                     "defaultEnabled":  true
+                 },
+                 {
+                     "id":  "net.openwg.common",
+                     "name":  "OpenWG Common",
+                     "category":  "Библиотеки",
+                     "version":  "2.9.0.0000",
+                     "file":  "net.openwg/net.openwg.common_2.9.0.0000.wotmod",
+                     "size":  8030734,
+                     "sha256":  "0511c2629b00f25610ac1157ff08c409aaa2c007ef134a2ed6e1d5daba7553e4",
+                     "description":  "Базовая библиотека OpenWG (включая настройки GPU и FPS неактивного окна).",
+                     "hint":  "Не выключай, если нужны OpenWG-моды.",
+                     "dependencies":  [
+
+                                      ],
+                     "downloadUrl":  "",
+                     "author":  "OpenWG",
+                     "authorUrl":  "https://gitlab.com/openwg",
+                     "defaultEnabled":  true
+                 },
+                 {
+                     "id":  "net.openwg.fix.battleresultscache",
+                     "name":  "Фикс кэша результатов боя",
+                     "category":  "Библиотеки",
+                     "version":  "1.9.0",
+                     "file":  "net.openwg/net.openwg.fix.battleresultscache_1.9.0.wotmod",
+                     "size":  6563,
+                     "sha256":  "a98a724e5dac3a1147a0a99a0ba20866db33dcc1378b412e036998170c0f06ab",
+                     "description":  "Исправляет баги кэширования послебоевой статистики.",
+                     "hint":  "Служебный фикс стабильности.",
+                     "dependencies":  [
+
+                                      ],
+                     "downloadUrl":  "",
+                     "author":  "OpenWG",
+                     "authorUrl":  "https://gitlab.com/openwg",
+                     "defaultEnabled":  true
+                 },
+                 {
+                     "id":  "net.openwg.fix.battleresultsreplays",
+                     "name":  "Фикс результатов в реплеях",
+                     "category":  "Библиотеки",
+                     "version":  "1.1.0",
+                     "file":  "net.openwg/net.openwg.fix.battleresultsreplays_1.1.0.wotmod",
+                     "size":  14404,
+                     "sha256":  "98a3eb1c509b33c247abf65b99bae40d77873e8b4f2ec58237b711f2a7228f2a",
+                     "description":  "Исправляет отображение результатов боя при просмотре реплеев.",
+                     "hint":  "Служебный фикс стабильности.",
+                     "dependencies":  [
+
+                                      ],
+                     "downloadUrl":  "",
+                     "author":  "OpenWG",
+                     "authorUrl":  "https://gitlab.com/openwg",
+                     "defaultEnabled":  true
+                 }
+             ]
 }

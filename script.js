@@ -184,31 +184,27 @@
     card.addEventListener("mouseenter", () => highlightRelations(mod.id));
     card.addEventListener("mouseleave", clearRelations);
 
-    if (mod.preview) {
+    const previews = (Array.isArray(mod.previews) && mod.previews.length
+      ? mod.previews
+      : (mod.preview ? [mod.preview] : [])
+    ).map((p) => (p.startsWith("http") ? p : `./${p}`));
+
+    if (previews.length > 0) {
       const thumbWrap = document.createElement("button");
       thumbWrap.type = "button";
       thumbWrap.className = "mod-thumb";
       thumbWrap.setAttribute("aria-label", `Открыть скриншот: ${mod.name}`);
       const img = document.createElement("img");
-      const url = mod.preview.startsWith("http") ? mod.preview : `./${mod.preview}`;
-      img.src = url;
+      img.src = previews[0];
       img.alt = mod.name;
       img.loading = "lazy";
       const zoomHint = document.createElement("span");
       zoomHint.className = "mod-thumb-hint";
-      zoomHint.textContent = "Открыть";
+      zoomHint.textContent = previews.length > 1 ? `1 / ${previews.length} · Открыть` : "Открыть";
       thumbWrap.append(img, zoomHint);
       thumbWrap.addEventListener("click", (e) => {
         e.stopPropagation();
-        const lb = document.getElementById("site-lightbox");
-        const titleEl = document.getElementById("site-lightbox-title");
-        const imgEl = document.getElementById("site-lightbox-img");
-        if (lb && titleEl && imgEl) {
-          titleEl.textContent = mod.name;
-          imgEl.src = url;
-          imgEl.alt = mod.name;
-          lb.hidden = false;
-        }
+        openSiteLightbox(mod.name, previews, 0);
       });
       card.append(thumbWrap);
     }
@@ -248,6 +244,16 @@
       meta.append(depTag);
     });
 
+    if (mod.authorUrl) {
+      const srcLink = document.createElement("a");
+      srcLink.className = "mod-src-link";
+      srcLink.href = mod.authorUrl;
+      srcLink.target = "_blank";
+      srcLink.rel = "noopener noreferrer";
+      srcLink.textContent = mod.authorUrl.includes("wgmods.net") ? "WGMods ↗" : (mod.author || "Источник ↗");
+      meta.append(srcLink);
+    }
+
     body.append(head, desc, meta);
     card.append(body);
     return card;
@@ -286,7 +292,10 @@
         rawCategory: m.category,
         description: m.description || "",
         dependencies: Array.isArray(m.dependencies) ? m.dependencies : [],
+        author: m.author || "",
+        authorUrl: m.authorUrl || "",
         preview: m.preview || null,
+        previews: Array.isArray(m.previews) ? m.previews : (m.preview ? [m.preview] : []),
       }));
       updateCategoryCounts();
       renderDepsMap();
@@ -415,17 +424,60 @@
     }
   }
 
+  let lbSlides = [];
+  let lbIdx = 0;
+
+  function renderSiteSlide() {
+    const imgEl = document.getElementById("site-lightbox-img");
+    const prevBtn = document.getElementById("site-lightbox-prev");
+    const nextBtn = document.getElementById("site-lightbox-next");
+    const cntEl = document.getElementById("site-lightbox-counter");
+    if (!imgEl || !lbSlides.length) return;
+    lbIdx = (lbIdx + lbSlides.length) % lbSlides.length;
+    imgEl.src = lbSlides[lbIdx];
+    const multi = lbSlides.length > 1;
+    if (prevBtn) prevBtn.hidden = !multi;
+    if (nextBtn) nextBtn.hidden = !multi;
+    if (cntEl) {
+      cntEl.hidden = !multi;
+      cntEl.textContent = `${lbIdx + 1} / ${lbSlides.length}`;
+    }
+  }
+
+  function openSiteLightbox(title, slides, startIdx = 0) {
+    const lb = document.getElementById("site-lightbox");
+    const titleEl = document.getElementById("site-lightbox-title");
+    const imgEl = document.getElementById("site-lightbox-img");
+    if (!lb || !titleEl || !imgEl) return;
+    lbSlides = slides.filter(Boolean);
+    lbIdx = startIdx;
+    titleEl.textContent = title;
+    imgEl.alt = title;
+    renderSiteSlide();
+    lb.hidden = false;
+  }
+
   const lbEl = document.getElementById("site-lightbox");
   const lbClose = document.getElementById("site-lightbox-close");
+  const lbPrev = document.getElementById("site-lightbox-prev");
+  const lbNext = document.getElementById("site-lightbox-next");
   if (lbEl && lbClose) {
     const closeLb = () => {
       lbEl.hidden = true;
+      lbSlides = [];
       const imgEl = document.getElementById("site-lightbox-img");
       if (imgEl) imgEl.src = "";
     };
     lbClose.addEventListener("click", closeLb);
+    if (lbPrev) lbPrev.addEventListener("click", () => { lbIdx--; renderSiteSlide(); });
+    if (lbNext) lbNext.addEventListener("click", () => { lbIdx++; renderSiteSlide(); });
     lbEl.addEventListener("click", (e) => { if (e.target === lbEl) closeLb(); });
-    document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !lbEl.hidden) closeLb(); });
+    document.addEventListener("keydown", (e) => {
+      if (lbEl.hidden) return;
+      if (e.key === "Escape") closeLb();
+      if (e.key === "ArrowLeft" && lbSlides.length > 1) { lbIdx--; renderSiteSlide(); }
+      if (e.key === "ArrowRight" && lbSlides.length > 1) { lbIdx++; renderSiteSlide(); }
+    });
   }
 
   hydrateLatestRelease();

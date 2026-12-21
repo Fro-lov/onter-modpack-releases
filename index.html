@@ -625,7 +625,12 @@
     <div class="site-lightbox-inner">
       <div class="site-lightbox-head">
         <span id="site-lightbox-title">Скриншот</span>
-        <button class="btn btn-secondary btn-sm" id="site-lightbox-close" type="button">Закрыть</button>
+        <div class="site-lightbox-actions">
+          <button class="btn btn-secondary btn-sm" id="site-lightbox-prev" type="button" hidden>←</button>
+          <span class="mono site-lightbox-counter" id="site-lightbox-counter" hidden>1 / 1</span>
+          <button class="btn btn-secondary btn-sm" id="site-lightbox-next" type="button" hidden>→</button>
+          <button class="btn btn-secondary btn-sm" id="site-lightbox-close" type="button">Закрыть</button>
+        </div>
       </div>
       <img id="site-lightbox-img" src="" alt="" />
     </div>
