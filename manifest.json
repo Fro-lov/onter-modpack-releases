@@ -106,7 +106,12 @@
                      "downloadUrl":  "",
                      "author":  "Onter",
                      "authorUrl":  "",
-                     "defaultEnabled":  true
+                     "defaultEnabled":  true,
+                     "preview":  "assets/mods/me.onter.anime_pbs_1.jpg",
+                     "previews":  [
+                                      "assets/mods/me.onter.anime_pbs_1.jpg",
+                                      "assets/mods/me.onter.anime_pbs_2.jpg"
+                                  ]
                  },
                  {
                      "id":  "sagtary.fps_ping",
