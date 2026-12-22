@@ -208,7 +208,15 @@
                                   ],
                      "runtimePaths":  [
                                           "audioww/audio_mods.xml"
-                                      ]
+                                      ],
+                     "extraFiles":  [
+                                        {
+                                            "url":  "https://github.com/Fro-lov/onter-modpack-releases/releases/download/mods-2.4.2.2/audio_mods.xml",
+                                            "target":  "res_mods/audioww/audio_mods.xml",
+                                            "check":  "res_mods/audioww/audio_mods.xml",
+                                            "kind":  "file"
+                                        }
+                                    ]
                  },
                  {
                      "id":  "champi.artyreadywarning",
@@ -532,7 +540,7 @@
                      "size":  19557,
                      "sha256":  "648dde4b83c50b2e7251e13fcee406df473e254df728b884da7b15549428d6ea",
                      "description":  "Ядро кастомной анимированной иконки «Шестого чувства» (используется твоя анимация 71G1L_ на 118 кадров, 10 сек).",
-                     "hint":  "Оставлен, так как обеспечивает текущую анимацию лампочки из mods/configs/sixthSense.xml.",
+                     "hint":  "Включает кастомную анимированную лампочку 71G1L_ (118 кадров, 10 сек) и конфиг sixthSense.xml — скачиваются автоматически.",
                      "dependencies":  [
 
                                       ],
@@ -543,7 +551,15 @@
                      "preview":  "assets/mods/sixthsense_core.jpg",
                      "previews":  [
                                       "assets/mods/sixthsense_core.jpg"
-                                  ]
+                                  ],
+                     "extraFiles":  [
+                                        {
+                                            "url":  "https://github.com/Fro-lov/onter-modpack-releases/releases/download/mods-2.4.2.2/sixthsense_assets.zip",
+                                            "target":  "game_root",
+                                            "check":  "mods/configs/sixthSense.xml",
+                                            "kind":  "zip"
+                                        }
+                                    ]
                  },
                  {
                      "id":  "aslain.modmenu",
