@@ -18,7 +18,7 @@
                      "dependencies":  [
 
                                       ],
-                     "downloadUrl":  "",
+                     "downloadUrl":  "https://github.com/Fro-lov/onter-modpack-releases/releases/download/mods-2.4.2.2/me.onter.quick_exit_1.0.0.wotmod",
                      "author":  "Onter",
                      "authorUrl":  "",
                      "defaultEnabled":  true,
@@ -40,7 +40,7 @@
                      "dependencies":  [
 
                                       ],
-                     "downloadUrl":  "",
+                     "downloadUrl":  "https://github.com/Fro-lov/onter-modpack-releases/releases/download/mods-2.4.2.2/me.onter.platoon_ready_1.0.0.wotmod",
                      "author":  "Onter",
                      "authorUrl":  "",
                      "defaultEnabled":  true
@@ -58,7 +58,7 @@
                      "dependencies":  [
 
                                       ],
-                     "downloadUrl":  "",
+                     "downloadUrl":  "https://github.com/Fro-lov/onter-modpack-releases/releases/download/mods-2.4.2.2/me.onter.extra_style_filters_1.0.0.wotmod",
                      "author":  "Onter",
                      "authorUrl":  "",
                      "defaultEnabled":  true,
@@ -80,7 +80,7 @@
                      "dependencies":  [
                                           "net.openwg.gameface"
                                       ],
-                     "downloadUrl":  "",
+                     "downloadUrl":  "https://github.com/Fro-lov/onter-modpack-releases/releases/download/mods-2.4.2.2/me.onter.extra_tank_filters_1.0.0.wotmod",
                      "author":  "Onter",
                      "authorUrl":  "",
                      "defaultEnabled":  true,
@@ -103,7 +103,7 @@
                                           "net.openwg.gameface",
                                           "aslain.modmenu"
                                       ],
-                     "downloadUrl":  "",
+                     "downloadUrl":  "https://github.com/Fro-lov/onter-modpack-releases/releases/download/mods-2.4.2.2/me.onter.anime_pbs_1.1.0.wotmod",
                      "author":  "Onter",
                      "authorUrl":  "",
                      "defaultEnabled":  true,
@@ -126,7 +126,7 @@
                      "dependencies":  [
 
                                       ],
-                     "downloadUrl":  "https://repo.aslain.com/wot_modmanager/Files/LAG_indicators/LAG_indicators_fps_ping_lag_287ad09c.zip",
+                     "downloadUrl":  "https://github.com/Fro-lov/onter-modpack-releases/releases/download/mods-2.4.2.2/sagtary.fps_ping_1.1.0.wotmod",
                      "author":  "Sagtary",
                      "authorUrl":  "https://wgmods.net/8015/",
                      "defaultEnabled":  true,
@@ -150,7 +150,7 @@
                      "dependencies":  [
 
                                       ],
-                     "downloadUrl":  "https://repo.aslain.com/wot_modmanager/Files/ColoredDamageStickers/ColoredDamageStickers_v1_b264fb0b.zip",
+                     "downloadUrl":  "https://github.com/Fro-lov/onter-modpack-releases/releases/download/mods-2.4.2.2/Damage-Sticker-V5-Hyster.wotmod",
                      "author":  "Hyster",
                      "authorUrl":  "",
                      "defaultEnabled":  true,
@@ -172,7 +172,7 @@
                      "dependencies":  [
 
                                       ],
-                     "downloadUrl":  "https://repo.aslain.com/wot_modmanager/Files/Camera/Camera_Sight_Responsive_Reticle_4aab9b9e.zip",
+                     "downloadUrl":  "https://github.com/Fro-lov/onter-modpack-releases/releases/download/mods-2.4.2.2/pruszko.responsive_reticle_1.0.12.wotmod",
                      "author":  "Pruszko",
                      "authorUrl":  "https://wgmods.net/7413/",
                      "defaultEnabled":  true,
@@ -196,7 +196,7 @@
                                           "aslain.modssettingsbridge",
                                           "net.openwg.gameface"
                                       ],
-                     "downloadUrl":  "https://repo.aslain.com/wot_modmanager/Files/crosshairs/crosshairs_HitmarkerPro_830299bc.zip",
+                     "downloadUrl":  "https://github.com/Fro-lov/onter-modpack-releases/releases/download/mods-2.4.2.2/aslain.hitmarkerpro_1.1.08.wotmod",
                      "author":  "Aslain",
                      "authorUrl":  "https://wgmods.net/7736/",
                      "defaultEnabled":  true,
@@ -225,7 +225,7 @@
                                           "champi.settingsgui",
                                           "net.openwg.gameface"
                                       ],
-                     "downloadUrl":  "https://repo.aslain.com/wot_modmanager/Files/AimHelpingMods/AimHelpingMods_artyreadywarning_0a0237a1.zip",
+                     "downloadUrl":  "https://github.com/Fro-lov/onter-modpack-releases/releases/download/mods-2.4.2.2/champi.artyreadywarning_0.76.003.wotmod",
                      "author":  "CHAMPi",
                      "authorUrl":  "https://wgmods.net/7066/",
                      "defaultEnabled":  true,
@@ -252,7 +252,7 @@
                                           "aslain.modssettingsbridge",
                                           "net.openwg.gameface"
                                       ],
-                     "downloadUrl":  "https://repo.aslain.com/wot_modmanager/Files/Player_Panels/Player_Panels_OldSkool_e282b57f.zip",
+                     "downloadUrl":  "https://github.com/Fro-lov/onter-modpack-releases/releases/download/mods-2.4.2.2/oldskool.players_panel_hp_1.4.1.wotmod",
                      "author":  "OldSkool",
                      "authorUrl":  "https://github.com/deadhat/wotmods-public",
                      "defaultEnabled":  true,
@@ -275,7 +275,7 @@
                                           "aslain.modmenu",
                                           "net.openwg.gameface"
                                       ],
-                     "downloadUrl":  "https://repo.aslain.com/wot_modmanager/Files/GarageMods/GarageMods_armor_hits_e5cfdc2e.zip",
+                     "downloadUrl":  "https://github.com/Fro-lov/onter-modpack-releases/releases/download/mods-2.4.2.2/sagtary.armor_hits_1.4.0.wotmod",
                      "author":  "Sagtary",
                      "authorUrl":  "https://wgmods.net/8076/",
                      "defaultEnabled":  true,
@@ -303,7 +303,7 @@
                                           "aslain.modssettingsbridge",
                                           "net.openwg.gameface"
                                       ],
-                     "downloadUrl":  "https://repo.aslain.com/WoT/CritZoneDecals_1.1.08_2.4.2.2.7z",
+                     "downloadUrl":  "https://github.com/Fro-lov/onter-modpack-releases/releases/download/mods-2.4.2.2/aslain.critzonedecals_1.1.08.wotmod",
                      "author":  "Aslain",
                      "authorUrl":  "https://wgmods.net/8347/",
                      "defaultEnabled":  true,
@@ -329,7 +329,7 @@
                      "dependencies":  [
 
                                       ],
-                     "downloadUrl":  "",
+                     "downloadUrl":  "https://github.com/Fro-lov/onter-modpack-releases/releases/download/mods-2.4.2.2/me.poliroid.pmod_1.81.18.wotmod",
                      "author":  "POLIROID",
                      "authorUrl":  "",
                      "defaultEnabled":  true,
@@ -351,7 +351,7 @@
                      "dependencies":  [
 
                                       ],
-                     "downloadUrl":  "",
+                     "downloadUrl":  "https://github.com/Fro-lov/onter-modpack-releases/releases/download/mods-2.4.2.2/tv.lebwa.gunmarks_1.4.02.wotmod",
                      "author":  "LeBwa",
                      "authorUrl":  "",
                      "defaultEnabled":  true,
@@ -375,7 +375,7 @@
                                           "aslain.modssettingsbridge",
                                           "net.openwg.gameface"
                                       ],
-                     "downloadUrl":  "https://repo.aslain.com/wot_modmanager/Files/GarageMods/GarageMods_Garage_Mastery_OldSkool_9eb47069.zip",
+                     "downloadUrl":  "https://github.com/Fro-lov/onter-modpack-releases/releases/download/mods-2.4.2.2/oldskool.masterys_in_hangar_1.3.2.wotmod",
                      "author":  "OldSkool",
                      "authorUrl":  "https://github.com/deadhat/wotmods-public",
                      "defaultEnabled":  true,
@@ -397,7 +397,7 @@
                      "dependencies":  [
                                           "net.openwg.gameface"
                                       ],
-                     "downloadUrl":  "https://repo.aslain.com/wot_modmanager/Files/GarageMods/GarageMods_Battle_Timing_Results_aabbb4d1.zip",
+                     "downloadUrl":  "https://github.com/Fro-lov/onter-modpack-releases/releases/download/mods-2.4.2.2/gravity.battle_timing_results.2.4.2.2.1.0.1.wotmod",
                      "author":  "Gravity_Assist",
                      "authorUrl":  "https://wgmods.net/8083/",
                      "defaultEnabled":  true,
@@ -422,7 +422,7 @@
                                           "aslain.modssettingsbridge",
                                           "net.openwg.gameface"
                                       ],
-                     "downloadUrl":  "https://repo.aslain.com/wot_modmanager/Files/GarageMods/GarageMods_researchprogressbar_14th_ua_ad750f95.zip",
+                     "downloadUrl":  "https://github.com/Fro-lov/onter-modpack-releases/releases/download/mods-2.4.2.2/com.14th_ua.garageprogressbar_12.0.0.wotmod",
                      "author":  "14th_ua",
                      "authorUrl":  "https://wgmods.net/7740/",
                      "defaultEnabled":  true,
@@ -447,7 +447,7 @@
                                           "aslain.modmenu",
                                           "net.openwg.gameface"
                                       ],
-                     "downloadUrl":  "https://repo.aslain.com/wot_modmanager/Files/GarageMods/GarageMods_campaigntracker_6bc2ca72.zip",
+                     "downloadUrl":  "https://github.com/Fro-lov/onter-modpack-releases/releases/download/mods-2.4.2.2/zanju.campaigntracker_1.3.6.wotmod",
                      "author":  "Zanju",
                      "authorUrl":  "https://wgmods.net/7874/",
                      "defaultEnabled":  true,
@@ -470,7 +470,7 @@
                      "dependencies":  [
 
                                       ],
-                     "downloadUrl":  "https://repo.aslain.com/wot_modmanager/Files/GarageMods/GarageMods_Crew_Book_Auto_Claim_48ba43bc.zip",
+                     "downloadUrl":  "https://github.com/Fro-lov/onter-modpack-releases/releases/download/mods-2.4.2.2/gravity.crew_book_auto_claim.2.4.2.2.1.1.1.wotmod",
                      "author":  "Gravity_Assist",
                      "authorUrl":  "https://wgmods.net/7718/",
                      "defaultEnabled":  true,
@@ -492,7 +492,7 @@
                      "dependencies":  [
 
                                       ],
-                     "downloadUrl":  "",
+                     "downloadUrl":  "https://github.com/Fro-lov/onter-modpack-releases/releases/download/mods-2.4.2.2/aslain.clanrewardsautoclaim_1.0.1.wotmod",
                      "author":  "AnNE_DoMini",
                      "authorUrl":  "https://wgmods.net/6711/",
                      "defaultEnabled":  true,
@@ -514,7 +514,7 @@
                      "dependencies":  [
 
                                       ],
-                     "downloadUrl":  "",
+                     "downloadUrl":  "https://github.com/Fro-lov/onter-modpack-releases/releases/download/mods-2.4.2.2/gravity.pet_gift_auto_claim.2.4.1.1.2.0.5.wotmod",
                      "author":  "Gravity_Assist",
                      "authorUrl":  "https://wgmods.net/7438/",
                      "defaultEnabled":  true,
@@ -536,7 +536,7 @@
                      "dependencies":  [
 
                                       ],
-                     "downloadUrl":  "",
+                     "downloadUrl":  "https://github.com/Fro-lov/onter-modpack-releases/releases/download/mods-2.4.2.2/sixthsense_core_0.0.1.wotmod",
                      "author":  "Community",
                      "authorUrl":  "",
                      "defaultEnabled":  true,
@@ -558,7 +558,7 @@
                      "dependencies":  [
                                           "net.openwg.gameface"
                                       ],
-                     "downloadUrl":  "https://repo.aslain.com/wot_modmanager/Files/Common/aslain.modmenu_2.1.22_14f3a5b5.zip",
+                     "downloadUrl":  "https://github.com/Fro-lov/onter-modpack-releases/releases/download/mods-2.4.2.2/aslain.modmenu_2.1.22.wotmod",
                      "author":  "Aslain",
                      "authorUrl":  "https://github.com/Aslain/modmenu",
                      "defaultEnabled":  true,
@@ -580,7 +580,7 @@
                      "dependencies":  [
                                           "aslain.modmenu"
                                       ],
-                     "downloadUrl":  "https://repo.aslain.com/wot_modmanager/Files/Common/aslain.modssettingsbridge_1.0.3_4bc0a6fc.zip",
+                     "downloadUrl":  "https://github.com/Fro-lov/onter-modpack-releases/releases/download/mods-2.4.2.2/aslain.modssettingsbridge_1.0.3.wotmod",
                      "author":  "Aslain",
                      "authorUrl":  "https://github.com/Aslain/modmenu",
                      "defaultEnabled":  true
@@ -598,7 +598,7 @@
                      "dependencies":  [
 
                                       ],
-                     "downloadUrl":  "https://repo.aslain.com/wot_modmanager/Files/Common/oldskool.playerspanel_api_1.0.2_a15be87d.zip",
+                     "downloadUrl":  "https://github.com/Fro-lov/onter-modpack-releases/releases/download/mods-2.4.2.2/oldskool.playerspanel_api_1.0.2.wotmod",
                      "author":  "OldSkool",
                      "authorUrl":  "https://github.com/deadhat/wotmods-public",
                      "defaultEnabled":  true
@@ -616,7 +616,7 @@
                      "dependencies":  [
 
                                       ],
-                     "downloadUrl":  "https://repo.aslain.com/wot_modmanager/Files/Common/champi.settingsgui_1.84.000_8c0b7969.zip",
+                     "downloadUrl":  "https://github.com/Fro-lov/onter-modpack-releases/releases/download/mods-2.4.2.2/champi.settingsgui_1.84.000.wotmod",
                      "author":  "CHAMPi",
                      "authorUrl":  "",
                      "defaultEnabled":  true
@@ -634,7 +634,7 @@
                      "dependencies":  [
 
                                       ],
-                     "downloadUrl":  "https://repo.aslain.com/WoT/CritZoneDecals_zones_2026.12.21.7z",
+                     "downloadUrl":  "https://github.com/Fro-lov/onter-modpack-releases/releases/download/mods-2.4.2.2/aslain.critzonedecals.zones_2026.12.21.wotmod",
                      "author":  "Aslain",
                      "authorUrl":  "https://wgmods.net/8347/",
                      "defaultEnabled":  true
@@ -652,7 +652,7 @@
                      "dependencies":  [
 
                                       ],
-                     "downloadUrl":  "https://repo.aslain.com/WoT/CritZoneDecals_estet_5.0.7z",
+                     "downloadUrl":  "https://github.com/Fro-lov/onter-modpack-releases/releases/download/mods-2.4.2.2/critzonedecals.estet_data_2.4.2.1.wotmod",
                      "author":  "Aslain",
                      "authorUrl":  "https://wgmods.net/8347/",
                      "defaultEnabled":  true
@@ -670,7 +670,7 @@
                      "dependencies":  [
 
                                       ],
-                     "downloadUrl":  "https://repo.aslain.com/wot_modmanager/Files/Common/net.openwg.gameface_1.2.2_79542268.zip",
+                     "downloadUrl":  "https://github.com/Fro-lov/onter-modpack-releases/releases/download/mods-2.4.2.2/net.openwg.gameface_1.2.2.wotmod",
                      "author":  "OpenWG",
                      "authorUrl":  "https://gitlab.com/openwg",
                      "defaultEnabled":  true
@@ -688,7 +688,7 @@
                      "dependencies":  [
 
                                       ],
-                     "downloadUrl":  "",
+                     "downloadUrl":  "https://github.com/Fro-lov/onter-modpack-releases/releases/download/mods-2.4.2.2/net.openwg.common_2.9.0.0000.wotmod",
                      "author":  "OpenWG",
                      "authorUrl":  "https://gitlab.com/openwg",
                      "defaultEnabled":  true
@@ -706,7 +706,7 @@
                      "dependencies":  [
 
                                       ],
-                     "downloadUrl":  "",
+                     "downloadUrl":  "https://github.com/Fro-lov/onter-modpack-releases/releases/download/mods-2.4.2.2/net.openwg.fix.battleresultscache_1.9.0.wotmod",
                      "author":  "OpenWG",
                      "authorUrl":  "https://gitlab.com/openwg",
                      "defaultEnabled":  true
@@ -724,7 +724,7 @@
                      "dependencies":  [
 
                                       ],
-                     "downloadUrl":  "",
+                     "downloadUrl":  "https://github.com/Fro-lov/onter-modpack-releases/releases/download/mods-2.4.2.2/net.openwg.fix.battleresultsreplays_1.1.0.wotmod",
                      "author":  "OpenWG",
                      "authorUrl":  "https://gitlab.com/openwg",
                      "defaultEnabled":  true
