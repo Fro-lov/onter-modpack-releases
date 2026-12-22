@@ -86,24 +86,6 @@
                                   ]
                  },
                  {
-                     "id":  "me.onter.banners_manager",
-                     "name":  "Менеджер баннеров",
-                     "category":  "Свои",
-                     "version":  "1.0.0",
-                     "file":  "me.onter.banners_manager_1.0.0.wotmod",
-                     "size":  42046,
-                     "sha256":  "41a61d7404a929d431402ab86345a78420e4cf9e53c3d3ac4ab946b71017a4ea",
-                     "description":  "Локальный пользовательский мод управления баннерами в ангаре.",
-                     "hint":  "Добавлен из твоей текущей папки модов 2.4.2.2.",
-                     "dependencies":  [
-
-                                      ],
-                     "downloadUrl":  "",
-                     "author":  "Onter",
-                     "authorUrl":  "",
-                     "defaultEnabled":  true
-                 },
-                 {
                      "id":  "sagtary.fps_ping",
                      "name":  "FPS, пинг и лаг",
                      "category":  "Бой и аналитика",
