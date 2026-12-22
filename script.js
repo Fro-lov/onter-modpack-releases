@@ -480,5 +480,12 @@
     });
   }
 
+  const heroAppShot = document.getElementById("hero-app-shot");
+  if (heroAppShot) {
+    heroAppShot.addEventListener("click", () => {
+      openSiteLightbox("Onter Modpack v0.3.2 — интерфейс приложения", ["./assets/app-preview.jpg"], 0);
+    });
+  }
+
   hydrateLatestRelease();
 })();
