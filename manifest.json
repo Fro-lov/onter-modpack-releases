@@ -177,7 +177,10 @@
                                       "assets/mods/aslain.hitmarkerpro_1.jpg",
                                       "assets/mods/aslain.hitmarkerpro_2.jpg",
                                       "assets/mods/aslain.hitmarkerpro_3.jpg"
-                                  ]
+                                  ],
+                     "runtimePaths":  [
+                                          "audioww/audio_mods.xml"
+                                      ]
                  },
                  {
                      "id":  "champi.artyreadywarning",
@@ -280,7 +283,10 @@
                      "previews":  [
                                       "assets/mods/aslain.critzonedecals_2.jpg",
                                       "assets/mods/aslain.critzonedecals_1.jpg"
-                                  ]
+                                  ],
+                     "runtimePaths":  [
+                                          "mods/critzonedecals"
+                                      ]
                  },
                  {
                      "id":  "me.poliroid.pmod",
