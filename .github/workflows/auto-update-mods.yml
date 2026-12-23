@@ -1,0 +1,55 @@
+name: Auto Update Mods
+
+on:
+  schedule:
+    # Run every 6 hours
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Check only (do not upload assets or commit manifest.json)"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  auto-update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout releases repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install 7z for .7z mod archives
+        run: sudo apt-get update && sudo apt-get install -y p7zip-full
+
+      - name: Run auto-updater
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: |
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            python3 scripts/auto_update_mods.py --dry-run
+          else
+            python3 scripts/auto_update_mods.py --apply
+          fi
+
+      - name: Commit and push updated manifest.json
+        if: inputs.dry_run != true
+        run: |
+          if git diff --quiet manifest.json; then
+            echo "manifest.json unchanged."
+            exit 0
+          fi
+          git config user.name "onter-modpack-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add manifest.json
+          git commit -m "chore(manifest): auto-update mods ($(date -u +%Y-%m-%d))"
+          git push origin main
