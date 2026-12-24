@@ -3,7 +3,7 @@
     "modpackName": "Onter Modpack",
     "modpackVersion": "0.3.0",
     "wotVersion": "2.4.2.2",
-    "updatedAt": "2026-12-23",
+    "updatedAt": "2026-12-24",
     "mods": [
         {
             "id": "me.onter.quick_exit",
@@ -87,17 +87,17 @@
             "id": "me.onter.anime_pbs",
             "name": "Аниме экран результатов боя",
             "category": "Свои",
-            "version": "1.1.0",
-            "file": "me.onter.anime_pbs_1.1.0.wotmod",
-            "size": 4357978,
-            "sha256": "150f3d932807bdd50e52248b87149f266a697df2bd730270fde974f12d49c73c",
+            "version": "1.1.2",
+            "file": "me.onter.anime_pbs_1.1.2.wotmod",
+            "size": 4363708,
+            "sha256": "a7f5c9749007596cde8080fde769ece03510197052b47e45f38d21409c241f18",
             "description": "Заменяет красную ленту позади 3D-танка на новом экране результатов боя случайным SFW аниме-артом с диагональным фейдом, затемнением под текст, ссылкой на источник и 6 стикерами достижений.",
             "hint": "Настраивается в меню модов в Ангаре (или через mods/configs/anime_pbs/config.json). Требует OpenWG Gameface.",
             "dependencies": [
                 "net.openwg.gameface",
                 "aslain.modmenu"
             ],
-            "downloadUrl": "https://github.com/Fro-lov/onter-modpack-releases/releases/download/mods-2.4.2.2/me.onter.anime_pbs_1.1.0.wotmod",
+            "downloadUrl": "https://github.com/Fro-lov/onter-modpack-releases/releases/download/mods-2.4.2.2/me.onter.anime_pbs_1.1.2.wotmod",
             "author": "Onter",
             "authorUrl": "",
             "defaultEnabled": true,
