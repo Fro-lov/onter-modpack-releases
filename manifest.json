@@ -29,16 +29,16 @@
             "id": "me.onter.platoon_ready",
             "name": "Защита взвода",
             "category": "Свои",
-            "version": "1.3.0",
-            "file": "me.onter.platoon_ready_1.3.0.wotmod",
-            "size": 25357,
-            "sha256": "7ed7c7e3f9a154e801d38fc4a2fce3532cd430f944c6261030186aa5b2303e19",
+            "version": "1.3.1",
+            "file": "me.onter.platoon_ready_1.3.1.wotmod",
+            "size": 26215,
+            "sha256": "89ce420f9eb122ee2e0a8ddfefe2c994cb0d753b496212ec99c2666d4e307272",
             "description": "Защищает взвод от раннего старта: пока не готовы все (2+), у командира кнопка «Готов/Не готов», затем «В бой!» с автостартом по таймеру.",
             "hint": "Клик по таймеру отменяет старт. В соло не мешает; автостарт и задержка — в Меню модов.",
             "dependencies": [
                 "net.openwg.gameface"
             ],
-            "downloadUrl": "https://github.com/Fro-lov/onter-modpack-releases/releases/download/mods-2.4.2.2/me.onter.platoon_ready_1.3.0.wotmod",
+            "downloadUrl": "https://github.com/Fro-lov/onter-modpack-releases/releases/download/mods-2.4.2.2/me.onter.platoon_ready_1.3.1.wotmod",
             "author": "Onter",
             "authorUrl": "",
             "defaultEnabled": true
